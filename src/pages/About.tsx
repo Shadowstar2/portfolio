@@ -1,7 +1,7 @@
-import PageHeading from '../components/PageHeading.jsx';
-import StackGrid from '../components/StackGrid.jsx';
-import SectionHeading from '../components/SectionHeading.jsx';
-import site from '../data/site.json';
+import PageHeading from '../components/PageHeading';
+import StackGrid from '../components/StackGrid';
+import SectionHeading from '../components/SectionHeading';
+import { site } from '../data/site';
 
 export default function About() {
   return <>
@@ -14,3 +14,5 @@ export default function About() {
     </section>
   </>;
 }
+
+

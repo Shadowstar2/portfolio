@@ -1,5 +1,5 @@
-import PageHeading from '../components/PageHeading.jsx';
-import site from '../data/site.json';
+import PageHeading from '../components/PageHeading';
+import { site } from '../data/site';
 const contactClass='min-h-28 border border-line bg-panel p-4 transition-colors hover:border-slate-500';
 export default function Contact() {
   return <><PageHeading crumb="Connect / 01" title="Open channel.">For project questions, research notes, or a useful collaboration:</PageHeading><section className="grid grid-cols-1 gap-3 pb-14 sm:grid-cols-2 lg:grid-cols-4">
@@ -8,3 +8,5 @@ export default function Contact() {
     <div className={contactClass}><b className="mb-4 block font-mono text-[10px] uppercase text-slate-500">03 / Minecraft</b><span className="text-sm">{site.profile.minecraft}</span></div>
   </section></>;
 }
+
+

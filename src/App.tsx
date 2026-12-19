@@ -1,12 +1,12 @@
 import { useLayoutEffect } from 'react';
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
-import Layout from './components/Layout.jsx';
-import About from './pages/About.jsx';
-import Contact from './pages/Contact.jsx';
-import Home from './pages/Home.jsx';
-import NotFound from './pages/NotFound.jsx';
-import ProjectDetail from './pages/ProjectDetail.jsx';
-import Projects from './pages/Projects.jsx';
+import Layout from './components/Layout';
+import About from './pages/About';
+import Contact from './pages/Contact';
+import Home from './pages/Home';
+import NotFound from './pages/NotFound';
+import ProjectDetail from './pages/ProjectDetail';
+import Projects from './pages/Projects';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -30,3 +30,5 @@ export default function App() {
     </Route></Routes>
   </>;
 }
+
+

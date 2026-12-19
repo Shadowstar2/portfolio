@@ -1,4 +1,6 @@
-{
+import type { SiteConfig } from '../types';
+
+export const site = {
   "profile": {
     "name": "ShadowstarDev",
     "brand": "Shadow Software",
@@ -79,4 +81,5 @@
     {"project":"cipher","phase":"Wave parameter controls · v0.8"},
     {"project":"shadow-proxy","phase":"1h session lifecycle · v1.4"}
   ]
-}
+} satisfies SiteConfig;
+

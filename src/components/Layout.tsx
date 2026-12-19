@@ -1,7 +1,8 @@
 import { Link, NavLink, Outlet } from 'react-router-dom';
-import site from '../data/site.json';
+import type { NavLinkRenderProps } from 'react-router-dom';
+import { site } from '../data/site';
 export default function Layout() {
-  const navClass = ({ isActive }) => 'transition-colors hover:text-white ' + (isActive ? 'text-white' : 'text-slate-400');
+  const navClass = ({ isActive }: NavLinkRenderProps) => 'transition-colors hover:text-white ' + (isActive ? 'text-white' : 'text-slate-400');
   return <div className="mx-auto flex min-h-screen max-w-6xl flex-col px-5 sm:px-8">
     <header className="flex min-h-[68px] items-center gap-5 border-b border-line">
       <Link className="mr-auto flex items-center gap-3 font-mono text-[10px] uppercase tracking-[.08em] text-slate-200" to="/"><span className="grid size-8 place-items-center border border-slate-700 text-xs">S/</span><span>{site.profile.brand}</span></Link>
@@ -16,3 +17,5 @@ export default function Layout() {
     </footer>
   </div>;
 }
+
+
