@@ -69,9 +69,10 @@
     {"date":"2025-02-08","text":"Added reduced-state signaling checks","project":"quantum-mind-research"}
   ],
   "stack": [
-    {"title":"Languages & Core","items":["Python","TypeScript / JavaScript","HTML + CSS","Git / GitHub"]},
-    {"title":"Simulation & Research","items":["NumPy","Jupyter / Colab","Toy models","Parameter sweeps"]},
-    {"title":"Web & Deployment","items":["Cloudflare Workers","Service Workers","Static assets","Edge routing"]}
+    {"title":"Languages","items":["Python","TypeScript / JavaScript","Kotlin","Java","HTML + CSS"]},
+    {"title":"Research & Simulation","items":["NumPy","Jupyter Notebooks","Google Colab","Toy models","Parameter sweeps"]},
+    {"title":"Web & Deployment","items":["React","React Router","Vite","Tailwind CSS","Cloudflare Workers","Cloudflare Pages","Service Workers"]},
+    {"title":"Build & Dev Tools","items":["Git / GitHub","Gradle","Paper","Velocity","OpenCode","Google Antigravity"]}
   ],
   "focus": [
     {"project":"quantum-mind-research","phase":"Integrity decay sweeps · cutoff 0.15"},
