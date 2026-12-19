@@ -1,0 +1,62 @@
+{
+  "profile": {
+    "name": "Yang",
+    "brand": "SHADOWSTAR / ENGINEERING NOTES",
+    "email": "hello@shadowstar.dev",
+    "github": "https://github.com/Shadowstar2",
+    "colab": "https://colab.research.google.com/",
+    "positioning": "I build small, inspectable systems at the edge of software, cryptography, and theoretical research.",
+    "about": "I learn by building: break a question into a small experiment, write down what the code actually does, and iterate in public through incremental commits. Most research starts as a Python or Colab simulation; the useful tools grow into careful web and edge deployments."
+  },
+  "projects": [
+    {
+      "slug": "shadow-proxy", "name": "Shadow Proxy", "category": "Web & Tools", "accent": "violet", "status": "ACTIVE", "version": "v1.4", "updated": "2025-02-18",
+      "summary": "An edge-relayed web proxy with a service worker and a deliberately short session lifecycle.",
+      "image": "/images/shadow-proxy.svg", "imageAlt": "Shadow Proxy architecture diagram",
+      "description": "A lightweight browsing layer routed through the edge. The client service worker coordinates requests while a one-hour session lifecycle keeps temporary state bounded.",
+      "repository": "https://github.com/Shadowstar2", "externalName": "Shadow Software",
+      "architecture": ["Browser UI submits a destination to the relay.", "Edge worker validates and forwards the request.", "An active service worker coordinates client navigation and cached shell assets.", "Session state expires after 1h; a new session starts cleanly."],
+      "presets": [{"label":"Example documentation","url":"https://developer.mozilla.org"},{"label":"Example research","url":"https://arxiv.org"}],
+      "changelog": [{"date":"2025-02-18","text":"Refined session expiry and service-worker lifecycle handling."},{"date":"2025-01-30","text":"Moved relay routing into the edge request path."}],
+      "termsText": "The proxy is an experimental browsing tool. Users are responsible for requests they make and for respecting the policies of destination services."
+    },
+    {
+      "slug": "cipher", "name": "Cipher", "category": "Cryptography", "accent": "mint", "status": "ACTIVE", "version": "v0.8", "updated": "2025-02-12",
+      "summary": "A four-stage wave encryption lab for exploring modular shifts and keyed Base85 packing.",
+      "image": "/images/cipher.svg", "imageAlt": "Cipher modular wave diagram",
+      "description": "Cipher is an experimental transform pipeline. It maps text into an alphabet of indices, applies a position-dependent modular shift from a sine wave, then packs the shuffled result as keyed Base85.",
+      "repository": "https://github.com/Shadowstar2", "externalName": "Shadow Software",
+      "stages": ["Encode each input symbol as an alphabet index.", "Evaluate a sine wave at each position and shift indices modulo the alphabet size.", "Apply the keyed Base85 packing and shuffle.", "Decode by reversing the keyed packing, wave shift, then index mapping."],
+      "parameters": [{"name":"Amplitude","value":"Controls the maximum modular displacement."},{"name":"Frequency","value":"Sets how quickly the wave moves across the message."},{"name":"Shuffle key","value":"Required to reverse the Base85 packing."}],
+      "changelog": [{"date":"2025-02-12","text":"Added configurable wave amplitude and frequency."},{"date":"2025-01-22","text":"Documented the keyed Base85 round-trip."}],
+      "termsText": "This is a learning and experimentation project, not a replacement for vetted cryptographic software."
+    },
+    {
+      "slug": "quantum-mind-research", "name": "Quantum Mind Research", "category": "Research", "accent": "cyan", "status": "IN PROGRESS", "version": "sweep 03", "updated": "2025-02-21",
+      "summary": "Python toy models for three-phase state transitions, reduced-state checks, and integrity decay.",
+      "image": "/images/quantum-mind-research.svg", "imageAlt": "Quantum Mind Research integrity sweep plot",
+      "description": "A computational notebook exploring a speculative three-phase model. The work treats each result as a property of the simulation and tests behavior through small reproducible experiments.",
+      "repository": "https://github.com/Shadowstar2",
+      "phases": [{"name":"Phase I","state":"Active","detail":"The modeled system retains its active state."},{"name":"Phase II","state":"Suppressed","detail":"Integrity decreases while the state remains recoverable."},{"name":"Phase III","state":"True Death","detail":"The model crosses its terminal integrity cutoff."}],
+      "experiments": ["Reduced-state no-signaling checks compare local marginals across remote settings.", "Integrity decay sweeps use a 0.15 cutoff to mark terminal transitions.", "Gradual decay preserves intermediate states; a hard threshold crossing produces a clearer terminal boundary but discards transition detail."],
+      "notebooks": [{"name":"01_three_phases_toy.ipynb","url":"https://github.com/Shadowstar2"},{"name":"03_no_signaling_and_sweeps.ipynb","url":"https://github.com/Shadowstar2"}],
+      "changelog": [{"date":"2025-02-21","text":"Ran integrity decay sweeps with a 0.15 cutoff."},{"date":"2025-02-08","text":"Added reduced-state no-signaling checks."},{"date":"2025-01-19","text":"Outlined the three-phase toy model."}]
+    }
+  ],
+  "logs": [
+    {"date":"2025-02-21","text":"Ran integrity decay sweeps at a 0.15 cutoff","project":"quantum-mind-research"},
+    {"date":"2025-02-18","text":"Tightened the proxy session lifecycle","project":"shadow-proxy"},
+    {"date":"2025-02-12","text":"Exposed wave parameters in the Cipher lab","project":"cipher"},
+    {"date":"2025-02-08","text":"Added reduced-state signaling checks","project":"quantum-mind-research"}
+  ],
+  "stack": [
+    {"title":"Languages & Core","items":["Python","TypeScript / JavaScript","HTML + CSS","Git / GitHub"]},
+    {"title":"Simulation & Research","items":["NumPy","Jupyter / Colab","Toy models","Parameter sweeps"]},
+    {"title":"Web & Deployment","items":["Cloudflare Workers","Service Workers","Static assets","Edge routing"]}
+  ],
+  "focus": [
+    {"project":"quantum-mind-research","phase":"Integrity decay sweeps · cutoff 0.15"},
+    {"project":"cipher","phase":"Wave parameter controls · v0.8"},
+    {"project":"shadow-proxy","phase":"1h session lifecycle · v1.4"}
+  ]
+}
