@@ -17,7 +17,7 @@ function App() {
   useEffect(() => {
     if (path === '/home') { history.replaceState({}, '', '/'); setPath('/'); return; }
     const project = bySlug[path.split('/')[2]];
-    document.title = path.startsWith('/projects/') && project ? project.name + ' — Yang' : path === '/projects' ? 'Projects — Yang' : 'Yang — Engineering Notes';
+    document.title = path.startsWith('/projects/') && project ? project.name + ' — ShadowstarDev' : path === '/projects' ? 'Projects — ShadowstarDev' : path === '/contact' ? 'Contact — ShadowstarDev' : path === '/about' ? 'About — ShadowstarDev' : 'ShadowstarDev — Portfolio';
     scrollTo(0, 0);
   }, [path]);
   const go = (to) => (event) => {
@@ -43,7 +43,7 @@ function App() {
     <section className="section" id="about"><div className="section-head"><h2 className="section-title">About me</h2><span className="section-kicker">METHOD / PRACTICE</span></div><p className="about-copy">{site.profile.about}</p></section></>;
   const Projects = () => <><Header crumb="INDEX / 01" title="Projects">Small tools and research notes, built in public and documented as they evolve.</Header><section className="listing"><div className="filter" role="tablist">{['All','Web & Tools','Cryptography','Research'].map(item => <button key={item} role="tab" aria-selected={filter===item} className={filter===item?'active':''} onClick={()=>setFilter(item)}>{item}</button>)}</div><ProjectGrid list={projects.filter(p=>filter==='All'||p.category===filter)} /></section></>;
   const About = () => <><Header crumb="NOTES / ABOUT" title="Learn by making.">A small practice at the intersection of hands-on software and careful questions.</Header><section className="section"><p className="about-copy">{site.profile.about}</p><div style={{marginTop:28}}><Stack /></div></section></>;
-  const Contact = () => <><Header crumb="CONNECT / 01" title="Open channel.">For project questions, research notes, or a useful collaboration:</Header><section className="contact-grid"><a className="contact-card" href={site.profile.github} target="_blank" rel="noreferrer"><b>01 / SOURCE</b><span>GitHub ↗</span></a><a className="contact-card" href={site.profile.colab} target="_blank" rel="noreferrer"><b>02 / NOTEBOOKS</b><span>Google Colab ↗</span></a><a className="contact-card" href={'mailto:'+site.profile.email}><b>03 / EMAIL</b><span>{site.profile.email} ↗</span></a></section></>;
+  const Contact = () => <><Header crumb="CONNECT / 01" title="Open channel.">For project questions, research notes, or a useful collaboration:</Header><section className="contact-grid"><a className="contact-card" href={site.profile.github} target="_blank" rel="noreferrer"><b>01 / SOURCE</b><span>GitHub · Shadowstar2 ↗</span></a><a className="contact-card" href={site.profile.colab} target="_blank" rel="noreferrer"><b>02 / NOTEBOOKS</b><span>Google Colab ↗</span></a><a className="contact-card" href={'mailto:'+site.profile.email}><b>03 / EMAIL</b><span>{site.profile.email} ↗</span></a><div className="contact-card"><b>04 / MINECRAFT</b><span>{site.profile.minecraft}</span></div></section></>;
   const Detail = ({ p }) => {
     let content, side;
     if (p.slug === 'shadow-proxy') {
@@ -66,7 +66,7 @@ function App() {
   else if(path==='/contact') page=<Contact />;
   else if(path.startsWith('/projects/')) page=bySlug[path.split('/')[2]]?<Detail p={bySlug[path.split('/')[2]]}/>:<section className="not-found"><div className="eyebrow">404 / ROUTE NOT FOUND</div><h1>That page isn't in this index.</h1><Link to="/projects" className="button">Browse projects →</Link></section>;
   else page=<section className="not-found"><div className="eyebrow">404 / ROUTE NOT FOUND</div><h1>That page isn't in this index.</h1><Link to="/projects" className="button">Browse projects →</Link></section>;
-  return <div className="site-shell"><header className="topbar"><Link className="brand" to="/"><span className="brand-mark">S/</span><span>{site.profile.brand}</span></Link><nav aria-label="Main navigation"><Link to="/projects">Projects</Link><Link to="/about">About</Link><Link to="/contact">Contact</Link></nav><span className="availability"><i/> OPEN TO IDEAS</span></header><main>{page}</main><footer><span>© {new Date().getFullYear()} {site.profile.name} · BUILT IN SMALL STEPS</span><nav aria-label="Footer navigation"><Link to="/">Home</Link><Link to="/projects">Projects</Link><Link to="/about">About</Link><Link to="/contact">Contact</Link></nav><a href={site.profile.github} target="_blank" rel="noreferrer">GitHub ↗</a></footer></div>;
+  return <div className="site-shell"><header className="topbar"><Link className="brand" to="/"><span className="brand-mark">S/</span><span>{site.profile.brand}</span></Link><nav aria-label="Main navigation"><Link to="/projects">Projects</Link><Link to="/about">About</Link><Link to="/contact">Contact</Link></nav><span className="availability"><i/> OPEN TO IDEAS</span></header><main>{page}</main><footer><span>© {new Date().getFullYear()} {site.profile.name} · PORTFOLIO WEBSITE</span><nav aria-label="Footer navigation"><Link to="/">Home</Link><Link to="/projects">Projects</Link><Link to="/about">About</Link><Link to="/contact">Contact</Link></nav><a href={site.profile.github} target="_blank" rel="noreferrer">GitHub ↗</a></footer></div>;
 }
 
 createRoot(document.getElementById('root')).render(<App />);
