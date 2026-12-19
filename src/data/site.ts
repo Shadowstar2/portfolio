@@ -5,6 +5,7 @@ export const site = {
     "name": "ShadowstarDev",
     "brand": "Shadow Software",
     "minecraft": "Shadowstar_2",
+    "discord": "shadowstar_2",
     "email": "shadowstardev@gmail.com",
     "github": "https://github.com/Shadowstar2",
     "positioning": "I create tools for software systems and theoretical research.",

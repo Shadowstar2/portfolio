@@ -2,6 +2,7 @@ export interface Profile {
   name: string;
   brand: string;
   minecraft: string;
+  discord: string;
   email: string;
   github: string;
   positioning: string;
