@@ -6,7 +6,13 @@
     "email": "shadowstardev@gmail.com",
     "github": "https://github.com/Shadowstar2",
     "positioning": "I create tools for software systems and theoretical research.",
-    "about": "I'm Yang, also known as ShadowstarDev/Shadowstar_2."
+    "about": "I'm Yang, also known as ShadowstarDev and as Shadowstar_2 in Minecraft. I enjoy taking a question from a rough idea to something I can run, inspect, and improve. I work independently, learning the tools a project needs and breaking bigger problems into small experiments. I track progress through incremental GitHub commits, use Python and Colab to explore simulations, and build web and edge software to turn useful ideas into working tools. My interests range from practical server utilities to exploratory research; across both, I value clear explanations, testable assumptions, and steady iteration.",
+    "aboutProject": {
+      "name": "SimpleBroadcast",
+      "url": "https://github.com/Shadowstar2/simplebroadcast",
+      "summary": "An open-source Minecraft broadcasting plugin built in Kotlin. It includes separate Paper and Velocity modules for formatted player announcements, scheduled broadcasts, sound notifications, target selection, and permission or trusted-user access controls.",
+      "tools": ["Kotlin 2.1", "Paper", "Velocity", "Gradle"]
+    }
   },
   "projects": [
     {
