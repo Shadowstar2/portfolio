@@ -3,11 +3,10 @@
     "name": "ShadowstarDev",
     "brand": "SHADOWSTARDEV / PORTFOLIO",
     "minecraft": "Shadowstar_2",
-    "email": "hello@shadowstar.dev",
+    "email": "shadowstardev@gmail.com",
     "github": "https://github.com/Shadowstar2",
-    "colab": "https://colab.research.google.com/",
-    "positioning": "I build small, inspectable systems at the edge of software, cryptography, and theoretical research.",
-    "about": "I learn by building: break a question into a small experiment, write down what the code actually does, and iterate in public through incremental commits. Most research starts as a Python or Colab simulation; the useful tools grow into careful web and edge deployments."
+    "positioning": "I create tools for software systems and theoretical research.",
+    "about": "I'm Yang, also known as ShadowstarDev/Shadowstar 2."
   },
   "projects": [
     {
