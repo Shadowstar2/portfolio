@@ -35,6 +35,7 @@ export interface Project {
   termsText?: string;
   stages?: string[];
   parameters?: { name: string; value: string }[];
+  secureMode?: { name: string; value: string }[];
   phases?: { name: string; state: string; detail: string }[];
   experiments?: string[];
   notebooks?: { name: string; url: string }[];

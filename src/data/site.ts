@@ -24,15 +24,16 @@ export const site = {
       "termsText": "The proxy is an experimental browsing tool. Users are responsible for requests they make and for respecting the policies of destination services."
     },
     {
-      "slug": "cipher", "name": "Cipher", "category": "Cryptography", "accent": "mint", "status": "ACTIVE", "version": "v0.8", "updated": "2025-02-12",
-      "summary": "A four-stage wave encryption lab for exploring modular shifts and keyed Base85 packing.",
+      "slug": "cipher", "name": "Cipher", "category": "Cryptography", "accent": "mint", "status": "ACTIVE", "version": "v1.1.1", "updated": "2026-12-20",
+      "summary": "A two-mode cryptography app: an educational wave transform and browser-native AES-GCM authenticated encryption.",
       "image": "/images/cipher.svg", "imageAlt": "Cipher modular wave diagram",
-      "description": "Cipher is an experimental transform pipeline. It maps text into an alphabet of indices, applies a position-dependent modular shift from a sine wave, then packs the shuffled result as keyed Base85.",
-      "repository": "https://github.com/Shadowstar2", "externalName": "Shadow Software",
-      "stages": ["Encode each input symbol as an alphabet index.", "Evaluate a sine wave at each position and shift indices modulo the alphabet size.", "Apply the keyed Base85 packing and shuffle.", "Decode by reversing the keyed packing, wave shift, then index mapping."],
-      "parameters": [{"name":"Amplitude","value":"Controls the maximum modular displacement."},{"name":"Frequency","value":"Sets how quickly the wave moves across the message."},{"name":"Shuffle key","value":"Required to reverse the Base85 packing."}],
-      "changelog": [{"date":"2025-02-12","text":"Added configurable wave amplitude and frequency."},{"date":"2025-01-22","text":"Documented the keyed Base85 round-trip."}],
-      "termsText": "This is a learning and experimentation project, not a replacement for vetted cryptographic software."
+      "description": "Cipher is a client-side React, Vite, and TypeScript app with two distinct modes. The Wave Encryption Lab visualizes a reversible four-stage transform; Secure Mode uses the browser Web Crypto API for authenticated AES-GCM encryption. Text processing and key derivation stay in the browser.",
+      "repository": "https://github.com/Shadowstar2/cipher", "externalName": "Shadow Software",
+      "stages": ["Index and hex: map supported symbols into a custom 95-character alphabet; normalize unsupported symbols and reversibly escape line breaks, em dashes, and literal tildes.","Binary expansion: display each custom index as eight bits. These bits represent the alphabet index, not the character's ASCII code.","Modular wave: shift each index by floor(amplitude × sin(frequency × position)), modulo 95; reverse the same offset when decoding.","Keyed Base85: seed a Fisher–Yates shuffle for a key-specific alphabet, then encode transformed values as base-95 digits with a leading sentinel into that Base85 alphabet."],
+      "parameters": [{"name":"Amplitude","value":"Sets the maximum modular displacement of the wave."},{"name":"Frequency","value":"Controls how quickly the sine wave changes across character positions."},{"name":"Secret key","value":"The Wave Lab needs the same key, amplitude, and frequency for decryption."},{"name":"Patristocrat mode","value":"Removes horizontal whitespace before encoding while preserving line breaks."}],
+      "secureMode": [{"name":"Cipher","value":"AES-256-GCM authenticated encryption using the browser Web Crypto API."},{"name":"Key derivation","value":"PBKDF2-HMAC-SHA256 with 600,000 iterations and the exact UTF-8 passphrase bytes."},{"name":"Fresh randomness","value":"Each encryption gets a random 16-byte salt and 12-byte nonce."},{"name":"Payload","value":"Versioned cpro1. Base64url payload; wrong keys and modified ciphertext fail authentication."},{"name":"Key handling","value":"Keys remain in component memory; text and key processing stay on the client. Secure Mode needs HTTPS or localhost."}],
+      "changelog": [{"date":"2026-12-20","text":"Added a security policy and clarified vulnerability reporting scope."},{"date":"2026-12-19","text":"Released Secure Mode with PBKDF2-SHA256, AES-256-GCM, versioned Base64url payloads, and tamper detection."},{"date":"2026-12-14","text":"Released the four-stage educational Wave Encryption Lab."}],
+      "termsText": "The Wave Encryption Lab is an educational visual transform and does not provide secure encryption. Secure Mode uses browser Web Crypto AES-GCM but has not had an independent security audit. Do not rely on the Wave Lab for sensitive information; evaluate your needs before using Secure Mode for important data."
     },
     {
       "slug": "quantum-mind-research", "name": "Quantum Mind Research", "category": "Research", "accent": "cyan", "status": "IN PROGRESS", "version": "sweep 03", "updated": "2025-02-21",
@@ -66,9 +67,10 @@ export const site = {
     }
   ],
   "logs": [
+    {"date":"2026-12-20","text":"Added a security policy and clarified vulnerability reporting for Cipher","project":"cipher"},
+    {"date":"2026-12-19","text":"Released Cipher Secure Mode with AES-256-GCM authenticated encryption","project":"cipher"},
     {"date":"2025-02-21","text":"Ran integrity decay sweeps at a 0.15 cutoff","project":"quantum-mind-research"},
     {"date":"2025-02-18","text":"Tightened the proxy session lifecycle","project":"shadow-proxy"},
-    {"date":"2025-02-12","text":"Exposed wave parameters in the Cipher lab","project":"cipher"},
     {"date":"2025-02-08","text":"Added reduced-state signaling checks","project":"quantum-mind-research"}
   ],
   "stack": [
@@ -79,7 +81,7 @@ export const site = {
   ],
   "focus": [
     {"project":"quantum-mind-research","phase":"Integrity decay sweeps · cutoff 0.15"},
-    {"project":"cipher","phase":"Wave parameter controls · v0.8"},
+    {"project":"cipher","phase":"Wave Lab + Secure Mode · v1.1.1"},
     {"project":"shadow-proxy","phase":"1h session lifecycle · v1.4"}
   ]
 } satisfies SiteConfig;

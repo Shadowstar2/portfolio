@@ -23,6 +23,7 @@ export default function ProjectDetail() {
     content = <>
       <section className="mb-9"><h2 className="mb-3 text-lg font-semibold">Four-stage transform</h2><ol className="list-decimal space-y-2 pl-5 text-sm leading-6 text-slate-400">{(project.stages ?? []).map(item=><li key={item}>{item}</li>)}</ol></section>
       <section className="mb-9"><h2 className="mb-3 text-lg font-semibold">Wave parameters &amp; key</h2>{(project.parameters ?? []).map(item=><div className="border-t border-line py-3" key={item.name}><b className="block font-mono text-[10px] text-slate-200">{item.name}</b><span className="text-xs text-slate-400">{item.value}</span></div>)}</section>
+      <section className="mb-9"><h2 className="mb-3 text-lg font-semibold">Secure Mode · AES-GCM</h2><p className="mb-3 text-sm leading-7 text-slate-400">A separate browser-native authenticated encryption mode; it does not use the educational wave transform.</p>{(project.secureMode ?? []).map(item=><div className="grid gap-1 border-t border-line py-3 sm:grid-cols-[145px_1fr]" key={item.name}><b className="font-mono text-[10px] text-emerald-200">{item.name}</b><span className="text-xs leading-6 text-slate-400">{item.value}</span></div>)}</section>
       <section className="mb-9"><h2 className="mb-3 text-lg font-semibold">Changelog</h2><LogList items={project.changelog}/></section>
       <section className="border-t border-line pt-4" id="terms"><h2 className="font-mono text-[10px] uppercase text-slate-300">Terms</h2><p className="mt-2 text-xs leading-6 text-slate-500">{project.termsText}</p></section>
     </>;
@@ -50,7 +51,7 @@ export default function ProjectDetail() {
       <h1 className="mt-4 text-4xl font-semibold tracking-[-.07em] sm:text-6xl">{project.name}</h1>
       <p className="mt-3 max-w-3xl text-sm leading-7 text-slate-400">{project.description}</p>
       <div className="mt-5 flex flex-wrap gap-x-4 gap-y-2 font-mono text-[9px] uppercase tracking-wide text-slate-500"><span className="text-slate-300">{project.category}</span><span>{project.status}{project.version ? ' · ' + project.version : ''}</span>{project.updated && <span>Updated {project.updated}</span>}</div>
-      <div className="mt-6 border border-line bg-panel p-3"><img className="max-h-[360px] w-full object-cover" src={project.image} alt={project.imageAlt}/></div>
+      <div className="mt-6 border border-line bg-panel p-3"><img className="max-h-[360px] w-full object-contain" src={project.image} alt={project.imageAlt}/></div>
     </div>
     <div className="grid gap-9 pt-7 lg:grid-cols-[minmax(0,1fr)_245px]"><div className="text-slate-300">{content}</div><aside className="grid content-start gap-3">{sidebar}</aside></div>
   </article>;
