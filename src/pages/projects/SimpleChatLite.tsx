@@ -25,7 +25,9 @@ const apiRoutes = [
 ];
 
 const changelog = [
-  {date:'2026-12-22',text:'Clear stale messages when switching chats so the selected conversation opens at the bottom.',project:metadata.slug}
+  {date:'2026-12-22',text:'Released SimpleChat Lite v1.0.0.',project:metadata.slug},
+  {date:'2026-12-22',text:'Clear stale messages when switching chats so the selected conversation opens at the bottom.',project:metadata.slug},
+  {date:'2026-12-21',text:'Started development of SimpleChat Lite.',project:metadata.slug}
 ];
 
 export default function SimpleChatLite() {
