@@ -36,7 +36,7 @@ export const site = {
       "termsText": "The Wave Encryption Lab is an educational visual transform and does not provide secure encryption. Secure Mode uses browser Web Crypto AES-GCM but has not had an independent security audit. Do not rely on the Wave Lab for sensitive information; evaluate your needs before using Secure Mode for important data."
     },
     {
-      "slug": "quantum-mind-research", "name": "Quantum Mind Research", "category": "Research", "accent": "cyan", "status": "IN PROGRESS", "version": "sweep 03", "updated": "2025-02-21",
+      "slug": "quantum-mind-research", "name": "Quantum Mind Research", "category": "Research", "accent": "cyan", "status": "IN PROGRESS", "version": "sweep 03", "updated": "2026-12-08",
       "summary": "Python toy models for three-phase state transitions, reduced-state checks, and integrity decay.",
       "image": "/images/quantum-mind-research.svg", "imageAlt": "Quantum Mind Research integrity sweep plot",
       "description": "A computational notebook exploring a speculative three-phase model. The work treats each result as a property of the simulation and tests behavior through small reproducible experiments.",
@@ -44,7 +44,7 @@ export const site = {
       "phases": [{"name":"Phase I","state":"Active","detail":"The modeled system retains its active state."},{"name":"Phase II","state":"Suppressed","detail":"Integrity decreases while the state remains recoverable."},{"name":"Phase III","state":"True Death","detail":"The model crosses its terminal integrity cutoff."}],
       "experiments": ["Reduced-state no-signaling checks compare local marginals across remote settings.", "Integrity decay sweeps use a 0.15 cutoff to mark terminal transitions.", "Gradual decay preserves intermediate states; a hard threshold crossing produces a clearer terminal boundary but discards transition detail."],
       "notebooks": [{"name":"01_three_phases_toy.ipynb","url":"https://github.com/Shadowstar2"},{"name":"03_no_signaling_and_sweeps.ipynb","url":"https://github.com/Shadowstar2"}],
-      "changelog": [{"date":"2025-02-21","text":"Ran integrity decay sweeps with a 0.15 cutoff."},{"date":"2025-02-08","text":"Added reduced-state no-signaling checks."},{"date":"2025-01-19","text":"Outlined the three-phase toy model."}]
+      "changelog": [{"date":"2026-12-08","text":"Ran integrity decay sweeps with a 0.15 cutoff."},{"date":"2025-02-08","text":"Added reduced-state no-signaling checks."},{"date":"2025-01-19","text":"Outlined the three-phase toy model."}]
     },
     {
       "slug": "simplebroadcast", "name": "SimpleBroadcast", "category": "Web & Tools", "accent": "amber", "status": "OPEN SOURCE", "version": "v1.3.0",
@@ -69,7 +69,7 @@ export const site = {
   "logs": [
     {"date":"2026-12-20","text":"Added a security policy and clarified vulnerability reporting for Cipher","project":"cipher"},
     {"date":"2026-12-19","text":"Released Cipher Secure Mode with AES-256-GCM authenticated encryption","project":"cipher"},
-    {"date":"2025-02-21","text":"Ran integrity decay sweeps at a 0.15 cutoff","project":"quantum-mind-research"},
+    {"date":"2026-12-08","text":"Ran integrity decay sweeps at a 0.15 cutoff","project":"quantum-mind-research"},
     {"date":"2025-02-18","text":"Tightened the proxy session lifecycle","project":"shadow-proxy"},
     {"date":"2025-02-08","text":"Added reduced-state signaling checks","project":"quantum-mind-research"}
   ],
