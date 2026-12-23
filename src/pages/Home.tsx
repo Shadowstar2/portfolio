@@ -13,6 +13,7 @@ const currentFocus = [
   { project: 'shadow-proxy', phase: '1h session lifecycle · v1.4' }
 ];
 const recentLogs: ChangeLogEntry[] = [
+  { date: '2026-12-22', text: 'Fixed stale messages when switching chats in SimpleChat Lite', project: 'simplechat-lite' },
   { date: '2026-12-20', text: 'Added a security policy and clarified vulnerability reporting for Cipher', project: 'cipher' },
   { date: '2026-12-19', text: 'Released Cipher Secure Mode with AES-256-GCM authenticated encryption', project: 'cipher' },
   { date: '2026-12-08', text: 'Ran Quantum Mind integrity decay sweeps at a 0.15 cutoff', project: 'quantum-mind-research' },

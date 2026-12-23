@@ -1,6 +1,6 @@
 import type { ComponentType } from 'react';
 
-export type ProjectAccent = 'violet' | 'mint' | 'cyan' | 'amber';
+export type ProjectAccent = 'violet' | 'mint' | 'cyan' | 'amber' | 'blue';
 
 export interface ProjectMeta {
   slug: string;
