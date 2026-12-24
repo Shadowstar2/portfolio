@@ -1,4 +1,4 @@
-import LogList from '../../components/LogList';
+import QuantumMindResearchChangelog from '../../components/QuantumMindResearchChangelog';
 import SideBox from '../../components/SideBox';
 import type { ProjectMeta } from '../../types';
 
@@ -19,16 +19,11 @@ export default function QuantumMindResearch() {
     'Integrity decay sweeps use a 0.15 cutoff to mark terminal transitions.',
     'Gradual decay preserves intermediate states; a hard threshold crossing produces a clearer terminal boundary but discards transition detail.'
   ];
-  const changelog = [
-    {date:'2026-12-08',text:'Ran integrity decay sweeps with a 0.15 cutoff.',project:metadata.slug},
-    {date:'2025-02-08',text:'Added reduced-state no-signaling checks.',project:metadata.slug},
-    {date:'2025-01-19',text:'Outlined the three-phase toy model.',project:metadata.slug}
-  ];
   return <div className="grid gap-9 pt-7 lg:grid-cols-[minmax(0,1fr)_245px]">
     <div className="text-slate-300">
       <section className="mb-9"><h2 className="mb-3 text-lg font-semibold">Three-phase state model</h2>{phases.map(([name,state,detail])=><div className="grid gap-2 border-t border-line py-3 sm:grid-cols-[165px_1fr]" key={name}><b className="font-mono text-[10px] text-cyan-200">{name} / {state}</b><span className="text-xs text-slate-400">{detail}</span></div>)}</section>
       <section className="mb-9"><h2 className="mb-3 text-lg font-semibold">Checks &amp; trade-offs</h2><ul className="list-disc space-y-2 pl-5 text-sm leading-6 text-slate-400">{experiments.map(item=><li key={item}>{item}</li>)}</ul></section>
-      <section className="mb-9"><h2 className="mb-3 text-lg font-semibold">Recent work</h2><LogList items={changelog}/></section>
+      <QuantumMindResearchChangelog />
     </div>
     <aside className="grid content-start gap-3"><SideBox title="Notebooks"><a href="https://github.com/Shadowstar2" target="_blank" rel="noreferrer">01_three_phases_toy.ipynb ↗</a><a href="https://github.com/Shadowstar2" target="_blank" rel="noreferrer">03_no_signaling_and_sweeps.ipynb ↗</a></SideBox><SideBox title="Repository"><a href={metadata.repository} target="_blank" rel="noreferrer">GitHub ↗</a></SideBox></aside>
   </div>;
