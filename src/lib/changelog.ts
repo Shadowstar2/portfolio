@@ -8,17 +8,17 @@ const CACHE_KEY = 'shadow_portfolio_changelog_v1';
 const CACHE_TTL_MS = 15 * 60 * 1000;
 const MAX_COMMIT_PAGES = 10;
 
-const EXCLUDED_REPOS = new Set(['cloudflare-proxy', 'shadow-proxy']);
-
 const REPO_TO_PROJECT_SLUG: Record<string, string> = {
   'simplechat-lite': 'simplechat-lite',
   cipher: 'cipher',
   simplebroadcast: 'simplebroadcast',
   'quantum-mind-research': 'quantum-mind-research',
+  'cloudflare-proxy': 'shadow-proxy',
   portfolio: 'portfolio'
 };
 
 const KNOWN_PROJECT_SLUGS = new Set([
+  'shadow-proxy',
   'cipher',
   'quantum-mind-research',
   'simplebroadcast',
@@ -139,7 +139,7 @@ async function fetchDeltaCommits(): Promise<ChangeLogEntry[]> {
 
     const sinceMs = snapshot.lastSyncedAt ? Date.parse(snapshot.lastSyncedAt) : 0;
     const reposToFetch = repos.filter(repo => {
-      if (repo.fork || EXCLUDED_REPOS.has(repo.name.toLowerCase())) return false;
+      if (repo.fork) return false;
       if (!sinceMs) return true;
       return Date.parse(repo.pushed_at) > sinceMs;
     });
