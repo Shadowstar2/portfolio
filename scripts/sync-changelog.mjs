@@ -5,12 +5,13 @@ import { fileURLToPath } from 'node:url';
 const GITHUB_USER = 'Shadowstar2';
 const GITHUB_API = 'https://api.github.com';
 
+const EXCLUDED_REPOS = new Set(['cloudflare-proxy', 'shadow-proxy']);
+
 const REPO_TO_PROJECT_SLUG = {
   'simplechat-lite': 'simplechat-lite',
   cipher: 'cipher',
   simplebroadcast: 'simplebroadcast',
   'quantum-mind-research': 'quantum-mind-research',
-  'shadow-proxy': 'shadow-proxy',
   portfolio: 'portfolio'
 };
 
@@ -44,7 +45,7 @@ async function fetchAllPublicRepos() {
     repos.push(...batch);
     if (batch.length < 100) break;
   }
-  return repos.filter(repo => !repo.fork);
+  return repos.filter(repo => !repo.fork && !EXCLUDED_REPOS.has(repo.name.toLowerCase()));
 }
 
 async function fetchRepoCommits(repoName, since) {

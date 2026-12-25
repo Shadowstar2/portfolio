@@ -13,7 +13,8 @@ export const metadata: ProjectMeta = {
   summary: 'A lightweight browser chat app using React, a Cloudflare Worker, and D1.',
   image: '/images/simplechat-lite.svg',
   imageAlt: 'SimpleChat Lite React, Worker, and D1 architecture diagram',
-  repository: 'https://github.com/Shadowstar2/simplechat-lite'
+  repository: 'https://github.com/Shadowstar2/SimpleChat-Lite',
+  website: 'https://simplechat-lite.school-a57.workers.dev/'
 };
 
 const apiRoutes = [
@@ -33,6 +34,6 @@ export default function SimpleChatLite() {
       <section className="mb-9"><h2 className="mb-3 text-lg font-semibold">Cloudflare setup</h2><ol className="list-decimal space-y-2 pl-5 text-sm leading-6 text-slate-400"><li>Create a D1 database and apply <code className="font-mono text-[11px] text-slate-300">schema.sql</code>.</li><li>Bind the database to the Worker as <code className="font-mono text-[11px] text-slate-300">DB</code>.</li><li>Set the <code className="font-mono text-[11px] text-slate-300">PASSWORD_PEPPER</code> Worker secret in the Cloudflare dashboard.</li><li>Build the static frontend and run the Worker locally with Wrangler.</li></ol></section>
       <SimpleChatLiteChangelog />
     </div>
-    <aside className="grid content-start gap-3"><SideBox title="Repository"><a href={metadata.repository} target="_blank" rel="noreferrer">GitHub / Shadowstar2 ↗</a><a href={metadata.repository + '/blob/main/README.md'} target="_blank" rel="noreferrer">Setup guide ↗</a></SideBox><SideBox title="Built with"><span>React · TypeScript · Vite</span><span>Tailwind CSS</span><span>Cloudflare Workers</span><span>Cloudflare D1</span><span>Web Crypto API</span></SideBox><SideBox title="License"><span>MIT</span></SideBox></aside>
+    <aside className="grid content-start gap-3"><SideBox title="Project links">{metadata.website && <a href={metadata.website} target="_blank" rel="noreferrer">Live website ↗</a>}<a href={metadata.repository} target="_blank" rel="noreferrer">GitHub / Shadowstar2 ↗</a><a href={metadata.repository + '/blob/main/README.md'} target="_blank" rel="noreferrer">Setup guide ↗</a></SideBox><SideBox title="Built with"><span>React · TypeScript · Vite</span><span>Tailwind CSS</span><span>Cloudflare Workers</span><span>Cloudflare D1</span><span>Web Crypto API</span></SideBox><SideBox title="License"><span>MIT</span></SideBox></aside>
   </div>;
 }

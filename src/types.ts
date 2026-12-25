@@ -14,6 +14,7 @@ export interface ProjectMeta {
   image: string;
   imageAlt: string;
   repository: string;
+  website?: string;
 }
 
 export interface ChangeLogEntry {

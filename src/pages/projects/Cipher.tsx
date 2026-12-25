@@ -6,7 +6,7 @@ import type { ProjectMeta } from '../../types';
 export const metadata: ProjectMeta = {
   slug: 'cipher', name: 'Cipher', category: 'Cryptography', accent: 'mint', status: 'ACTIVE', version: 'v1.1.1', updated: '2026-12-20',
   summary: 'A two-mode cryptography app: an educational wave transform and browser-native AES-GCM authenticated encryption.',
-  image: '/images/cipher.svg', imageAlt: 'Cipher Wave Lab and Secure Mode diagram', repository: 'https://github.com/Shadowstar2/cipher'
+  image: '/images/cipher.svg', imageAlt: 'Cipher Wave Lab and Secure Mode diagram', repository: 'https://github.com/Shadowstar2/Cipher', website: 'https://cipher-1qh.pages.dev/'
 };
 
 const stages = [
@@ -39,6 +39,6 @@ export default function Cipher() {
       <section className="mb-9"><h2 className="mb-3 text-lg font-semibold">Changelog</h2><LogList items={changelog}/></section>
       <section className="border-t border-line pt-4" id="terms"><h2 className="font-mono text-[10px] uppercase text-slate-300">Terms &amp; security limits</h2><p className="mt-2 text-xs leading-6 text-slate-500">The Wave Encryption Lab is an educational visual transform and does not provide secure encryption. Secure Mode uses browser Web Crypto AES-GCM but has not had an independent security audit. Do not rely on the Wave Lab for sensitive information; evaluate your needs before using Secure Mode for important data.</p></section>
     </div>
-    <aside className="grid content-start gap-3"><SideBox title="Project links"><a href={metadata.repository} target="_blank" rel="noreferrer">GitHub / Shadow Software ↗</a><a href={metadata.repository + '/releases'} target="_blank" rel="noreferrer">Releases ↗</a><a href="#terms">Terms ↓</a></SideBox><SideBox title="Two modes"><span>Wave Lab · educational transform</span><span>Secure Mode · authenticated encryption</span></SideBox></aside>
+    <aside className="grid content-start gap-3"><SideBox title="Project links">{metadata.website && <a href={metadata.website} target="_blank" rel="noreferrer">Live website ↗</a>}<a href={metadata.repository} target="_blank" rel="noreferrer">GitHub / Shadow Software ↗</a><a href={metadata.repository + '/releases'} target="_blank" rel="noreferrer">Releases ↗</a><a href="#terms">Terms ↓</a></SideBox><SideBox title="Two modes"><span>Wave Lab · educational transform</span><span>Secure Mode · authenticated encryption</span></SideBox></aside>
   </div>;
 }

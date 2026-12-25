@@ -5,7 +5,7 @@ import type { ProjectMeta } from '../../types';
 export const metadata: ProjectMeta = {
   slug: 'quantum-mind-research', name: 'Quantum Mind Research', category: 'Research', accent: 'cyan', status: 'IN PROGRESS', version: 'sweep 03', updated: '2026-12-08',
   summary: 'Python toy models for three-phase state transitions, reduced-state checks, and integrity decay.',
-  image: '/images/quantum-mind-research.svg', imageAlt: 'Quantum Mind Research integrity sweep plot', repository: 'https://github.com/Shadowstar2'
+  image: '/images/quantum-mind-research.svg', imageAlt: 'Quantum Mind Research integrity sweep plot', repository: 'https://github.com/Shadowstar2/quantum-mind-research'
 };
 
 export default function QuantumMindResearch() {
@@ -25,6 +25,6 @@ export default function QuantumMindResearch() {
       <section className="mb-9"><h2 className="mb-3 text-lg font-semibold">Checks &amp; trade-offs</h2><ul className="list-disc space-y-2 pl-5 text-sm leading-6 text-slate-400">{experiments.map(item=><li key={item}>{item}</li>)}</ul></section>
       <QuantumMindResearchChangelog />
     </div>
-    <aside className="grid content-start gap-3"><SideBox title="Notebooks"><a href="https://github.com/Shadowstar2" target="_blank" rel="noreferrer">01_three_phases_toy.ipynb ↗</a><a href="https://github.com/Shadowstar2" target="_blank" rel="noreferrer">03_no_signaling_and_sweeps.ipynb ↗</a></SideBox><SideBox title="Repository"><a href={metadata.repository} target="_blank" rel="noreferrer">GitHub ↗</a></SideBox></aside>
+    <aside className="grid content-start gap-3"><SideBox title="Notebooks"><a href={metadata.repository} target="_blank" rel="noreferrer">01_three_phases_toy.ipynb ↗</a><a href={metadata.repository} target="_blank" rel="noreferrer">03_no_signaling_and_sweeps.ipynb ↗</a></SideBox><SideBox title="Repository"><a href={metadata.repository} target="_blank" rel="noreferrer">GitHub ↗</a></SideBox></aside>
   </div>;
 }
