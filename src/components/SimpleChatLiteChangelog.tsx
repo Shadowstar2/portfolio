@@ -7,7 +7,7 @@ export default function SimpleChatLiteChangelog() {
   return (
     <section>
       <h2 className="mb-3 text-lg font-semibold">Changelog</h2>
-      <LogList items={entries} />
+      <LogList items={entries} pageSize={12} />
     </section>
   );
 }

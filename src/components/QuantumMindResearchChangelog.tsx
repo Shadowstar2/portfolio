@@ -7,7 +7,7 @@ export default function QuantumMindResearchChangelog() {
   return (
     <section className="mb-9">
       <h2 className="mb-3 text-lg font-semibold">Recent work</h2>
-      <LogList items={entries} />
+      <LogList items={entries} pageSize={12} />
     </section>
   );
 }
