@@ -1,11 +1,14 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import LogList from '../components/LogList';
 import PageHeading from '../components/PageHeading';
 import { getEntryHref, useChangelog } from '../lib/changelog';
 
+const PAGE_SIZE = 50;
+
 export default function Changelog() {
   const { entries, loading, lastSyncedAt } = useChangelog();
   const [selectedProject, setSelectedProject] = useState<string>('all');
+  const [page, setPage] = useState<number>(1);
 
   const projects = useMemo(() => {
     const counts = new Map<string, number>();
@@ -22,6 +25,18 @@ export default function Changelog() {
         : entries.filter(entry => entry.project === selectedProject),
     [entries, selectedProject]
   );
+
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const currentPage = Math.min(page, totalPages);
+
+  useEffect(() => {
+    setPage(1);
+  }, [selectedProject]);
+
+  const paginated = useMemo(() => {
+    const start = (currentPage - 1) * PAGE_SIZE;
+    return filtered.slice(start, start + PAGE_SIZE);
+  }, [filtered, currentPage]);
 
   const syncNote = lastSyncedAt
     ? `Snapshot ${lastSyncedAt.slice(0, 10)} · Live GitHub sync`
@@ -69,7 +84,45 @@ export default function Changelog() {
         </span>
       </div>
 
-      <LogList items={filtered} projectHref={getEntryHref} showProject />
+      {paginated.length > 0 ? (
+        <LogList items={paginated} projectHref={getEntryHref} showProject />
+      ) : (
+        <p className="py-8 font-mono text-xs text-slate-500">
+          {loading ? 'Loading commits from GitHub…' : 'No commits found.'}
+        </p>
+      )}
+
+      {totalPages > 1 && (
+        <div className="mt-6 flex items-center justify-between border-t border-line pt-4 font-mono text-[10px] uppercase tracking-wider">
+          <button
+            type="button"
+            disabled={currentPage <= 1}
+            onClick={() => {
+              setPage(p => Math.max(1, p - 1));
+              window.scrollTo(0, 0);
+            }}
+            className="border border-line px-3 py-1.5 text-slate-300 transition-colors hover:border-slate-500 hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
+          >
+            ← Previous
+          </button>
+
+          <span className="text-slate-500">
+            Page {currentPage} of {totalPages}
+          </span>
+
+          <button
+            type="button"
+            disabled={currentPage >= totalPages}
+            onClick={() => {
+              setPage(p => Math.min(totalPages, p + 1));
+              window.scrollTo(0, 0);
+            }}
+            className="border border-line px-3 py-1.5 text-slate-300 transition-colors hover:border-slate-500 hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
+          >
+            Next page →
+          </button>
+        </div>
+      )}
     </div>
   );
 }

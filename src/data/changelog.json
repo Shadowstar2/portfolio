@@ -426,16 +426,6 @@
       "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/c06d8c234587383529a325135906787ccf05326f"
     },
     {
-      "date": "2026-12-22",
-      "text": "Released SimpleChat Lite v1.0.0",
-      "project": "simplechat-lite"
-    },
-    {
-      "date": "2026-12-22",
-      "text": "Clear stale messages when switching chats so the selected conversation opens at the bottom.",
-      "project": "simplechat-lite"
-    },
-    {
       "date": "2026-12-21",
       "text": "Highlight changelog version badges",
       "project": "cipher",
@@ -476,11 +466,6 @@
       "url": "https://github.com/Shadowstar2/Cipher/commit/01ecdc1746a80277817c78e6a2deab4f725576ea"
     },
     {
-      "date": "2026-12-21",
-      "text": "Started development of SimpleChat Lite",
-      "project": "simplechat-lite"
-    },
-    {
       "date": "2026-12-20",
       "text": "Rename browser page title",
       "project": "cipher",
@@ -495,11 +480,6 @@
       "repo": "Cipher",
       "sha": "6223e8682c7afeda44178a6aa07f07dfc4a3765f",
       "url": "https://github.com/Shadowstar2/Cipher/commit/6223e8682c7afeda44178a6aa07f07dfc4a3765f"
-    },
-    {
-      "date": "2026-12-20",
-      "text": "Added a security policy and clarified vulnerability reporting for Cipher",
-      "project": "cipher"
     },
     {
       "date": "2026-12-19",
@@ -638,11 +618,6 @@
       "url": "https://github.com/Shadowstar2/Business-Website-Template/commit/3ee5941cd25f76254895dfa695c18b2d16583295"
     },
     {
-      "date": "2026-12-19",
-      "text": "Released Cipher Secure Mode with AES-256-GCM authenticated encryption",
-      "project": "cipher"
-    },
-    {
       "date": "2026-12-17",
       "text": "Preserve line breaks in encoded messages",
       "project": "cipher",
@@ -763,11 +738,6 @@
       "url": "https://github.com/Shadowstar2/Cipher/commit/550e02e3465ec9f85c5aedf8dfffbfe1ea0a181b"
     },
     {
-      "date": "2026-12-14",
-      "text": "Released the four-stage educational Wave Encryption Lab.",
-      "project": "cipher"
-    },
-    {
       "date": "2026-12-11",
       "text": "Add MIT LICENSE",
       "project": "business-website-template",
@@ -878,11 +848,6 @@
       "repo": "quantum-mind-research",
       "sha": "cac1211a3de64ff038f6490d311db63844b267da",
       "url": "https://github.com/Shadowstar2/quantum-mind-research/commit/cac1211a3de64ff038f6490d311db63844b267da"
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Ran Quantum Mind integrity decay sweeps at a 0.15 cutoff",
-      "project": "quantum-mind-research"
     },
     {
       "date": "2026-12-04",
@@ -1355,16 +1320,6 @@
       "repo": "SimpleBroadcast",
       "sha": "b9f043411c373e8e57157ef376fccc55884c5781",
       "url": "https://github.com/Shadowstar2/SimpleBroadcast/commit/b9f043411c373e8e57157ef376fccc55884c5781"
-    },
-    {
-      "date": "2025-02-18",
-      "text": "Tightened the Shadow Proxy session lifecycle",
-      "project": "shadow-proxy"
-    },
-    {
-      "date": "2025-01-30",
-      "text": "Moved relay routing into the edge request path.",
-      "project": "shadow-proxy"
     }
   ]
 }

@@ -6,7 +6,7 @@ import SectionHeading from './SectionHeading';
 const HOME_LOG_LIMIT = 12;
 
 export default function RecentLogs() {
-  const { entries } = useChangelog();
+  const { entries, loading } = useChangelog();
   const visibleEntries = entries.slice(0, HOME_LOG_LIMIT);
 
   return (
@@ -22,7 +22,13 @@ export default function RecentLogs() {
           </Link>
         }
       />
-      <LogList items={visibleEntries} projectHref={getEntryHref} />
+      {visibleEntries.length > 0 ? (
+        <LogList items={visibleEntries} projectHref={getEntryHref} />
+      ) : (
+        <p className="py-4 font-mono text-xs text-slate-500">
+          {loading ? 'Loading recent commits…' : 'No commits available.'}
+        </p>
+      )}
     </section>
   );
 }
