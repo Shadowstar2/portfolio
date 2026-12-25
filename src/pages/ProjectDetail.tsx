@@ -18,7 +18,7 @@ export default function ProjectDetail() {
       <div className="mt-5 flex flex-wrap gap-x-4 gap-y-2 font-mono text-[9px] uppercase tracking-wide text-slate-500"><span className="text-slate-300">{meta.category}</span><span>{meta.status}{meta.version ? ' · ' + meta.version : ''}</span>{meta.updated && <span>Updated {meta.updated}</span>}</div>
       <div className="mt-4 flex flex-wrap gap-3 font-mono text-[10px] uppercase tracking-wider">
         {meta.website && <a className="border border-slate-600 bg-panel px-3 py-1.5 text-slate-200 transition-colors hover:border-slate-400 hover:text-white" href={meta.website} target="_blank" rel="noreferrer">Live website ↗</a>}
-        <a className="border border-line px-3 py-1.5 text-slate-400 transition-colors hover:border-slate-500 hover:text-white" href={meta.repository} target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a className="border border-slate-600 bg-panel px-3 py-1.5 text-slate-200 transition-colors hover:border-slate-400 hover:text-white" href={meta.repository} target="_blank" rel="noreferrer">GitHub ↗</a>
       </div>
       <div className="mt-6 border border-line bg-panel p-3"><img className="max-h-[360px] w-full object-contain" src={meta.image} alt={meta.imageAlt}/></div>
     </div>

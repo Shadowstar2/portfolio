@@ -69,7 +69,7 @@ export default function LogList({ items, projectHref, showProject = false, pageS
             type="button"
             disabled={currentPage <= 1}
             onClick={() => setPage(p => Math.max(1, p - 1))}
-            className="border border-line px-3 py-1.5 text-slate-300 transition-colors hover:border-slate-500 hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
+            className="border border-slate-600 bg-panel px-3 py-1.5 text-slate-200 transition-colors hover:border-slate-400 hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
           >
             ← Previous
           </button>
@@ -82,7 +82,7 @@ export default function LogList({ items, projectHref, showProject = false, pageS
             type="button"
             disabled={currentPage >= totalPages}
             onClick={() => setPage(p => Math.min(totalPages, p + 1))}
-            className="border border-line px-3 py-1.5 text-slate-300 transition-colors hover:border-slate-500 hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
+            className="border border-slate-600 bg-panel px-3 py-1.5 text-slate-200 transition-colors hover:border-slate-400 hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
           >
             Next page →
           </button>

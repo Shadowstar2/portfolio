@@ -57,7 +57,7 @@ export default function Changelog() {
               'border px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider transition-colors ' +
               (selectedProject === 'all'
                 ? 'border-slate-400 bg-panel text-white'
-                : 'border-line text-slate-400 hover:border-slate-600 hover:text-slate-200')
+                : 'border-slate-700 bg-panel/60 text-slate-300 hover:border-slate-500 hover:text-white')
             }
           >
             All ({entries.length})
@@ -71,7 +71,7 @@ export default function Changelog() {
                 'border px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider transition-colors ' +
                 (selectedProject === project
                   ? 'border-slate-400 bg-panel text-white'
-                  : 'border-line text-slate-400 hover:border-slate-600 hover:text-slate-200')
+                  : 'border-slate-700 bg-panel/60 text-slate-300 hover:border-slate-500 hover:text-white')
               }
             >
               {project} ({count})
@@ -101,7 +101,7 @@ export default function Changelog() {
               setPage(p => Math.max(1, p - 1));
               window.scrollTo(0, 0);
             }}
-            className="border border-line px-3 py-1.5 text-slate-300 transition-colors hover:border-slate-500 hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
+            className="border border-slate-600 bg-panel px-3 py-1.5 text-slate-200 transition-colors hover:border-slate-400 hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
           >
             ← Previous
           </button>
@@ -117,7 +117,7 @@ export default function Changelog() {
               setPage(p => Math.min(totalPages, p + 1));
               window.scrollTo(0, 0);
             }}
-            className="border border-line px-3 py-1.5 text-slate-300 transition-colors hover:border-slate-500 hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
+            className="border border-slate-600 bg-panel px-3 py-1.5 text-slate-200 transition-colors hover:border-slate-400 hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
           >
             Next page →
           </button>
