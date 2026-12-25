@@ -1,6 +1,430 @@
 {
-  "lastSyncedAt": null,
+  "lastSyncedAt": "2026-12-25T00:53:06.732Z",
   "entries": [
+    {
+      "date": "2026-12-25",
+      "text": "feat: add automated GitHub changelog with weekly snapshot and /changelog page",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "f9efc3cc06c8dfd0d931eb88dd5a5ff8fd82584d",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/f9efc3cc06c8dfd0d931eb88dd5a5ff8fd82584d"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Sync Quantum Mind research changelog dates",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "34239260b4e9b15ddcffb6b9e4a65c690c2c78e6",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/34239260b4e9b15ddcffb6b9e4a65c690c2c78e6"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "feat: add R2-backed profile picture upload and display",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "9c7c3ff442a58c4cf55511b9734b335213d164a6",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/9c7c3ff442a58c4cf55511b9734b335213d164a6"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "perf: add adaptive polling backoff and pause background polls",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "796a31be7d882e3cba4b74f5d037f9daff724dd3",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/796a31be7d882e3cba4b74f5d037f9daff724dd3"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "feat: add up-arrow edit shortcut and show display names with usernames",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "2333a9a0d719a8823223389179075874437a7a75",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/2333a9a0d719a8823223389179075874437a7a75"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "feat: add message replies, editing, and deletion",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "fb15df814496afda6c261fa881419002e75f5f85",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/fb15df814496afda6c261fa881419002e75f5f85"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "perf: reduce D1 round-trips and add incremental message polling",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "bebb3c3c042c0e0134630ff278a696e83194f288",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/bebb3c3c042c0e0134630ff278a696e83194f288"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Move page sections and changelogs into components",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "a89e9ea2e0a557143569b07f6db5e36c787344be",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/a89e9ea2e0a557143569b07f6db5e36c787344be"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Add SimpleChat Lite launch timeline",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "a3daa4b041ef96f1cee2c81bb3991e820528074b",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/a3daa4b041ef96f1cee2c81bb3991e820528074b"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Add SimpleChat Lite project dossier",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "69e74cdebf9489aaeebc3d34653df9e67e87d3d7",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/69e74cdebf9489aaeebc3d34653df9e67e87d3d7"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Extract home hero component",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "8698f0471e34e02b4543aa9f1d7cc98262f4f01a",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/8698f0471e34e02b4543aa9f1d7cc98262f4f01a"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Move portfolio copy into page components",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "3197d4f1544115403b94754109daca2643f065ac",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/3197d4f1544115403b94754109daca2643f065ac"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Correct Quantum Mind Research date",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "06837d55b8dfef1396fde18851bbabc57413ffd5",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/06837d55b8dfef1396fde18851bbabc57413ffd5"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "style: tighten sidebar header spacing",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "9d2f3f30d8fc9167e5236f6441f5987afd3c4293",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/9d2f3f30d8fc9167e5236f6441f5987afd3c4293"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "style: make sidebar legal links clearer",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "0a44c3bc6a4c5ddd6f3dc3a0cf0f86b72ab47ffd",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/0a44c3bc6a4c5ddd6f3dc3a0cf0f86b72ab47ffd"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "feat: add legal links to chat sidebar",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "0ba8b626b19096adcfd0bae9215ef4cc0dddbe3e",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/0ba8b626b19096adcfd0bae9215ef4cc0dddbe3e"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "feat: add legal page navigation",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "1f9b67136379b35fec5213a73c0319ae91d68ea1",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/1f9b67136379b35fec5213a73c0319ae91d68ea1"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "feat: add terms and changelog pages",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "2754daae90557f867aa8ce6fe160659234d5ec64",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/2754daae90557f867aa8ce6fe160659234d5ec64"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "docs: add SimpleChat Lite terms and changelog",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "d33a1d99634da77c0ade2d4ae15202b6dd60f0ea",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/d33a1d99634da77c0ade2d4ae15202b6dd60f0ea"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "chore: checkpoint before v1.0.0 documentation",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "5a8c45d55d14c2ca9c92252e1adb576499ecf138",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/5a8c45d55d14c2ca9c92252e1adb576499ecf138"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Clear stale messages on chat switch so chats open directly at bottom",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "496cfa85bd8d310a25cc54021360b87cc5f1eefc",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/496cfa85bd8d310a25cc54021360b87cc5f1eefc"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Blend scrollbar into dark theme and land directly at bottom on chat switch",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "eb7e38c25461be6eb5ab697979c0c7bf81d9e008",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/eb7e38c25461be6eb5ab697979c0c7bf81d9e008"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Preserve message scroll position across page reloads",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "6f83683552e68482a445c2ada8c23e09ab0d3da1",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/6f83683552e68482a445c2ada8c23e09ab0d3da1"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Size incoming message bubbles to fit content",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "cc0af4f67ca045443f47279fea04f1835c6ecd85",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/cc0af4f67ca045443f47279fea04f1835c6ecd85"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Use smooth scroll when at bottom of message list",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "3fb72e6d912b1fa5d5f363c63af0126a3947ab9a",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/3fb72e6d912b1fa5d5f363c63af0126a3947ab9a"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Style incoming message boxes and make message sending instant",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "f96a456c3eac0b2887faa1f606b14895dcd1ef2c",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/f96a456c3eac0b2887faa1f606b14895dcd1ef2c"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Add chat URL query state and auto-scroll to bottom",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "890b49926e4e93409c3c9b16d2f0834d224b5983",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/890b49926e4e93409c3c9b16d2f0834d224b5983"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Add optimistic UI for instant message sending",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "06cefb913b2b37d4d014f09947e729bbe96563e3",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/06cefb913b2b37d4d014f09947e729bbe96563e3"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Restore original DMs, group chats, and profile settings on D1",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "7829af62ae84fdd578c2397d4b81f3e2338f37fe",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/7829af62ae84fdd578c2397d4b81f3e2338f37fe"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Remove school and class references from UI and README",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "6f6dd39be578c430b05555f1e6034c10bab15db5",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/6f6dd39be578c430b05555f1e6034c10bab15db5"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Remove general channel from sidebar and message pane",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "c63d5f03b345e7ddec9a8caa63e0ec904ce354f3",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/c63d5f03b345e7ddec9a8caa63e0ec904ce354f3"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Add D1 database_id and database_name to wrangler.jsonc",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "02e1612dcbaf0e3479bc0e2357da0c3c90f2a26b",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/02e1612dcbaf0e3479bc0e2357da0c3c90f2a26b"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Fix postcss version and sync package-lock.json for npm ci",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "e70ef99a7f305c0870d145e90f80a01730680feb",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/e70ef99a7f305c0870d145e90f80a01730680feb"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Update README for SimpleChat Lite",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "8e375746ad909f184f674cf8ac29973cd4b344f1",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/8e375746ad909f184f674cf8ac29973cd4b344f1"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Refactor SimpleChat Lite to Cloudflare D1 auth and messaging",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "a183078e87b9659093335675ca33acf74982d067",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/a183078e87b9659093335675ca33acf74982d067"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Use Wrangler Supabase vars for Vite builds",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "364a89fe8e256bdd9924e1d3da70bfb689473246",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/364a89fe8e256bdd9924e1d3da70bfb689473246"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Configure Supabase Worker runtime vars",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "b60db8ed9dda7a9d1ca8f9874b2b210ebc0d40ec",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/b60db8ed9dda7a9d1ca8f9874b2b210ebc0d40ec"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Use username availability RPC",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "1c0e911d7dc055970b7a15851be0b217a18d8b68",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/1c0e911d7dc055970b7a15851be0b217a18d8b68"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Fix Supabase signup lookup and auth routes",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "23e8ea18d1df24a76762423dac27bdfe584a069d",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/23e8ea18d1df24a76762423dac27bdfe584a069d"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Improve username auth errors and synthetic email",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "3902e5a67fe9f2fa46e11779030fe4350801693c",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/3902e5a67fe9f2fa46e11779030fe4350801693c"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Add username-first auth and chat layout updates",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "e561812d2fd7d95a6a4ee570b4e2a99c19750b1d",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/e561812d2fd7d95a6a4ee570b4e2a99c19750b1d"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Remove legacy channel wording from frontend",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "d0b80337c145860dd23c96d6f3563aca72e696f7",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/d0b80337c145860dd23c96d6f3563aca72e696f7"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Show detailed Supabase conversation errors",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "4c4c78347ae523183221804155f4f55ffe177754",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/4c4c78347ae523183221804155f4f55ffe177754"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Align chat queries with conversation schema",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "b59d8aed503568605b2efe3cc2ed52788da91dd5",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/b59d8aed503568605b2efe3cc2ed52788da91dd5"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Update Cipher dossier and center project previews",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "d1a7517fdb09a30a62bf244e38a7e14783c898b0",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/d1a7517fdb09a30a62bf244e38a7e14783c898b0"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Clean up Google OAuth return URLs",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "27a33de33a645a5bb6a1612257c3de1e0a7c17a2",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/27a33de33a645a5bb6a1612257c3de1e0a7c17a2"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Update workspace and email examples",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "79c15e565a57b91fde7d981421c6f94303d21e2d",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/79c15e565a57b91fde7d981421c6f94303d21e2d"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Add SimpleChat logo and favicon",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "ff1a4e526da6002257c71cbbf389ab367dd05b2d",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/ff1a4e526da6002257c71cbbf389ab367dd05b2d"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Refactor app into modular components",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "223d8cea48c68616b2d3e74188f16b657ceb63c6",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/223d8cea48c68616b2d3e74188f16b657ceb63c6"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Add MIT license",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "cc98f5697c89c9be3510f69557aa7619bef2e6ca",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/cc98f5697c89c9be3510f69557aa7619bef2e6ca"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Fix nullable Supabase realtime client",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "cfd1dfba1a7a2e13dfc7a1f31df4d1da46a3b87c",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/cfd1dfba1a7a2e13dfc7a1f31df4d1da46a3b87c"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Build SimpleChat v1.0.0",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "4d7866a66064e12ce28110a611119950d35ca9b3",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/4d7866a66064e12ce28110a611119950d35ca9b3"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "first commit",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "c06d8c234587383529a325135906787ccf05326f",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/c06d8c234587383529a325135906787ccf05326f"
+    },
     {
       "date": "2026-12-22",
       "text": "Released SimpleChat Lite v1.0.0",
@@ -13,8 +437,64 @@
     },
     {
       "date": "2026-12-21",
+      "text": "Highlight changelog version badges",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "988ed8c3d07bce76a9b714ec3bd9bdaf84237254",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/988ed8c3d07bce76a9b714ec3bd9bdaf84237254"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Clarify changelog release scope",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "f9414c56f1c2b33d2e7f30d88c483ebfbaaa8cc2",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/f9414c56f1c2b33d2e7f30d88c483ebfbaaa8cc2"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Align changelog release headings",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "c1160cc1c8ba3167bb7f40b2d1fc75dbd8c8ab01",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/c1160cc1c8ba3167bb7f40b2d1fc75dbd8c8ab01"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Label original changelog as v1.0.0",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "b453b93ae0cbeb88b3e34a29e97d91412b51d7c6",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/b453b93ae0cbeb88b3e34a29e97d91412b51d7c6"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Add GitHub security policy",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "01ecdc1746a80277817c78e6a2deab4f725576ea",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/01ecdc1746a80277817c78e6a2deab4f725576ea"
+    },
+    {
+      "date": "2026-12-21",
       "text": "Started development of SimpleChat Lite",
       "project": "simplechat-lite"
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Rename browser page title",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "c76774e985387bb9da9b06a49e9f7580ece272f0",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/c76774e985387bb9da9b06a49e9f7580ece272f0"
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Add versioned changelog and site footer links",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "6223e8682c7afeda44178a6aa07f07dfc4a3765f",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/6223e8682c7afeda44178a6aa07f07dfc4a3765f"
     },
     {
       "date": "2026-12-20",
@@ -23,8 +503,264 @@
     },
     {
       "date": "2026-12-19",
+      "text": "Update contact details with Discord",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "935f089115eb3f12af7bab7a3daeba4c6b3e1d55",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/935f089115eb3f12af7bab7a3daeba4c6b3e1d55"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Convert portfolio app to TypeScript",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "90e7cdcd813a3fdba05578bffc64c349c2d2eba6",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/90e7cdcd813a3fdba05578bffc64c349c2d2eba6"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Expand tools and technology list",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "7d9f0901de0a581821a2c171f55c865b9bef40f7",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/7d9f0901de0a581821a2c171f55c865b9bef40f7"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Scroll to top on route navigation",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "8ab4a8dfc04c741b8e5052bfc50ed7f18fdd9952",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/8ab4a8dfc04c741b8e5052bfc50ed7f18fdd9952"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Add SimpleBroadcast as a portfolio project",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "5f8923df9877fa92bcaeda6679354e66c2ce1874",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/5f8923df9877fa92bcaeda6679354e66c2ce1874"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Expand About page and feature SimpleBroadcast",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "13aed5985f4ba5c33fbbcfc81a285952a4d1296d",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/13aed5985f4ba5c33fbbcfc81a285952a4d1296d"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Rebuild Shadow Software portfolio with React Vite and Tailwind",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "cc9f85d95a53601369032ae94f8a87a712904006",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/cc9f85d95a53601369032ae94f8a87a712904006"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Modify personal information",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "c0b9807956d221baadd87779c870eeda4b3d3335",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/c0b9807956d221baadd87779c870eeda4b3d3335"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Update portfolio branding to ShadowstarDev",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "3d942c09f8d99a8f34974bc00dd22fdcc5fdf037",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/3d942c09f8d99a8f34974bc00dd22fdcc5fdf037"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Initial portfolio site with project dossiers",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "19cce7a1742f33f0a0bd928b54eb7d96c08779f9",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/19cce7a1742f33f0a0bd928b54eb7d96c08779f9"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Preserve em dashes in both modes",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "e2d2374f9bba13c403701704154c0f7ec74f1a69",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/e2d2374f9bba13c403701704154c0f7ec74f1a69"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Sort changelog newest first",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "e9c1a067ca3a8ac9446f60702049fb01f7e55fb3",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/e9c1a067ca3a8ac9446f60702049fb01f7e55fb3"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Improve key visibility and copying",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "c50dc886f2708de4c0d22c190e5f28b6fdc2b11c",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/c50dc886f2708de4c0d22c190e5f28b6fdc2b11c"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Add Secure Mode and mode selector",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "014a53b5113fbd8a315f59f2561ec8b72e6d3a5b",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/014a53b5113fbd8a315f59f2561ec8b72e6d3a5b"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Fix partial_trace_b einsum and consolidate notebook 03 into single cell",
+      "project": "quantum-mind-research",
+      "repo": "quantum-mind-research",
+      "sha": "cda0af9a7549ed55d8a53f8cf96e49287380ff9c",
+      "url": "https://github.com/Shadowstar2/quantum-mind-research/commit/cda0af9a7549ed55d8a53f8cf96e49287380ff9c"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Delete notebooks directory",
+      "project": "business-website-template",
+      "repo": "Business-Website-Template",
+      "sha": "eb41b64b92edc3e5e7b907157df12a2dc91000d2",
+      "url": "https://github.com/Shadowstar2/Business-Website-Template/commit/eb41b64b92edc3e5e7b907157df12a2dc91000d2"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Fix partial_trace_b einsum and consolidate notebook 03 into single cell",
+      "project": "business-website-template",
+      "repo": "Business-Website-Template",
+      "sha": "3ee5941cd25f76254895dfa695c18b2d16583295",
+      "url": "https://github.com/Shadowstar2/Business-Website-Template/commit/3ee5941cd25f76254895dfa695c18b2d16583295"
+    },
+    {
+      "date": "2026-12-19",
       "text": "Released Cipher Secure Mode with AES-256-GCM authenticated encryption",
       "project": "cipher"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Preserve line breaks in encoded messages",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "e48eecdf23f7eacff1c3fb3774e0eb45412b6866",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/e48eecdf23f7eacff1c3fb3774e0eb45412b6866"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Use Pages domain root as home",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "ba61cbb922e4e78391bc7d12f515aed6fee3a190",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/ba61cbb922e4e78391bc7d12f515aed6fee3a190"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Redirect cipher path and move output copy control",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "9aa5240858c34aef98caa300c6890b25e34ddbe0",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/9aa5240858c34aef98caa300c6890b25e34ddbe0"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Add Cipher favicon",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "326f1f12400a0e210064da82ed952347ef68d36d",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/326f1f12400a0e210064da82ed952347ef68d36d"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Add home changelog and terms pages",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "da444f3c5d5348c0bca002e873a26a1c6d1aa3af",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/da444f3c5d5348c0bca002e873a26a1c6d1aa3af"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Show missing key status prominently",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "36836738d7e62a81d01dd8c200baf6a30df9a355",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/36836738d7e62a81d01dd8c200baf6a30df9a355"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Require a key before transforming messages",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "cb67d056fec332aead78446837ee441d164ded1d",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/cb67d056fec332aead78446837ee441d164ded1d"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Keep controls visible beside message workspace",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "d90cc22dd0b8ef09d57cdf9673f8a4decb31d43e",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/d90cc22dd0b8ef09d57cdf9673f8a4decb31d43e"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Rework message workspace layout",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "27059b8938eb69b3ec190e2d62432a27f9ae6b51",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/27059b8938eb69b3ec190e2d62432a27f9ae6b51"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Add copy key control",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "301f2b0ff49dc48f79257bf6dc83bb4a12f81d10",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/301f2b0ff49dc48f79257bf6dc83bb4a12f81d10"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Clarify key and fix input icon overlap",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "58c7da460b76031e1af17d297eea3b8205a4e558",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/58c7da460b76031e1af17d297eea3b8205a4e558"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Fix TypeScript build configuration",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "6b471ca4dd7966f2ca388e0540bd1b9c1f5d285e",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/6b471ca4dd7966f2ca388e0540bd1b9c1f5d285e"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Add MIT license",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "ca23f635e81af5a674c37582b1fe9b83656a92ba",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/ca23f635e81af5a674c37582b1fe9b83656a92ba"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Rename app to Cipher",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "23ef265a286876d4eac95414d90627dc0dc63596",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/23ef265a286876d4eac95414d90627dc0dc63596"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Build CipherWave encoding web app",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "550e02e3465ec9f85c5aedf8dfffbfe1ea0a181b",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/550e02e3465ec9f85c5aedf8dfffbfe1ea0a181b"
     },
     {
       "date": "2026-12-14",
@@ -32,9 +768,593 @@
       "project": "cipher"
     },
     {
+      "date": "2026-12-11",
+      "text": "Add MIT LICENSE",
+      "project": "business-website-template",
+      "repo": "Business-Website-Template",
+      "sha": "cda5b7364c0719cf0ed88d716c7ffff82619b073",
+      "url": "https://github.com/Shadowstar2/Business-Website-Template/commit/cda5b7364c0719cf0ed88d716c7ffff82619b073"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Add no-signaling checks, integrity decay sweep/plot, and hybrid threshold notes in 03",
+      "project": "quantum-mind-research",
+      "repo": "quantum-mind-research",
+      "sha": "3206599485ef946eb3ca7186663f86ff5b44b75c",
+      "url": "https://github.com/Shadowstar2/quantum-mind-research/commit/3206599485ef946eb3ca7186663f86ff5b44b75c"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Update Phase I mutual info threshold to 0.15 and verify phase labels",
+      "project": "quantum-mind-research",
+      "repo": "quantum-mind-research",
+      "sha": "e3389e6206578d3298bee4bf135a4f047a121039",
+      "url": "https://github.com/Shadowstar2/quantum-mind-research/commit/e3389e6206578d3298bee4bf135a4f047a121039"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Implement phase classification rules for two-qubit density matrix states",
+      "project": "quantum-mind-research",
+      "repo": "quantum-mind-research",
+      "sha": "558aea4c85b7ef266d9f4e8b8693e09e918e52e6",
+      "url": "https://github.com/Shadowstar2/quantum-mind-research/commit/558aea4c85b7ef266d9f4e8b8693e09e918e52e6"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Add reusable two-qubit density matrix module for Phases I-III",
+      "project": "quantum-mind-research",
+      "repo": "quantum-mind-research",
+      "sha": "040d6f5998ca5b350308b5cc2cff94cf36ff1595",
+      "url": "https://github.com/Shadowstar2/quantum-mind-research/commit/040d6f5998ca5b350308b5cc2cff94cf36ff1595"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Add two-qubit density matrix prototype for Phases I-III and binding metrics",
+      "project": "quantum-mind-research",
+      "repo": "quantum-mind-research",
+      "sha": "eed41dac9e4fba9dc4d91e49cca2f13e009bd942",
+      "url": "https://github.com/Shadowstar2/quantum-mind-research/commit/eed41dac9e4fba9dc4d91e49cca2f13e009bd942"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Add initial Phase I-III toy simulation notebook",
+      "project": "quantum-mind-research",
+      "repo": "quantum-mind-research",
+      "sha": "6f85c71840ed632d622e8555215f08bacd788eba",
+      "url": "https://github.com/Shadowstar2/quantum-mind-research/commit/6f85c71840ed632d622e8555215f08bacd788eba"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Create two_site_phases.py",
+      "project": "quantum-mind-research",
+      "repo": "quantum-mind-research",
+      "sha": "f18f290d0af4810f47fd78249922f02611f80be7",
+      "url": "https://github.com/Shadowstar2/quantum-mind-research/commit/f18f290d0af4810f47fd78249922f02611f80be7"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Delete src",
+      "project": "quantum-mind-research",
+      "repo": "quantum-mind-research",
+      "sha": "9e41b5706f081194648bd9ce8d4e91dcda663b69",
+      "url": "https://github.com/Shadowstar2/quantum-mind-research/commit/9e41b5706f081194648bd9ce8d4e91dcda663b69"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Update src",
+      "project": "quantum-mind-research",
+      "repo": "quantum-mind-research",
+      "sha": "362a2d10c983df0dcbf61ff4be2b653ea7d8e6ff",
+      "url": "https://github.com/Shadowstar2/quantum-mind-research/commit/362a2d10c983df0dcbf61ff4be2b653ea7d8e6ff"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Create src directory",
+      "project": "quantum-mind-research",
+      "repo": "quantum-mind-research",
+      "sha": "569639729d9273d494c44b7f05927ec2059a8aeb",
+      "url": "https://github.com/Shadowstar2/quantum-mind-research/commit/569639729d9273d494c44b7f05927ec2059a8aeb"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Enhance README with project details and structure",
+      "project": "quantum-mind-research",
+      "repo": "quantum-mind-research",
+      "sha": "5299b43fe166cd0ac37b3f3d4cf96b68f9115de7",
+      "url": "https://github.com/Shadowstar2/quantum-mind-research/commit/5299b43fe166cd0ac37b3f3d4cf96b68f9115de7"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Add local Colab output files to .gitignore",
+      "project": "quantum-mind-research",
+      "repo": "quantum-mind-research",
+      "sha": "dc2f348e4274f2f57885f1837e7583fb262ae949",
+      "url": "https://github.com/Shadowstar2/quantum-mind-research/commit/dc2f348e4274f2f57885f1837e7583fb262ae949"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Initial commit",
+      "project": "quantum-mind-research",
+      "repo": "quantum-mind-research",
+      "sha": "cac1211a3de64ff038f6490d311db63844b267da",
+      "url": "https://github.com/Shadowstar2/quantum-mind-research/commit/cac1211a3de64ff038f6490d311db63844b267da"
+    },
+    {
       "date": "2026-12-08",
       "text": "Ran Quantum Mind integrity decay sweeps at a 0.15 cutoff",
       "project": "quantum-mind-research"
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Add GitHub repository link to UI footers",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "b436c36a77f0bd11746ed15e5e2440d441c18012",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/b436c36a77f0bd11746ed15e5e2440d441c18012"
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Keep developer credit on placeholder contact",
+      "project": "business-website-template",
+      "repo": "Business-Website-Template",
+      "sha": "1133d495ef873e01dd87aa85519503efd181bfb9",
+      "url": "https://github.com/Shadowstar2/Business-Website-Template/commit/1133d495ef873e01dd87aa85519503efd181bfb9"
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Merge remote-tracking branch 'origin/main'",
+      "project": "business-website-template",
+      "repo": "Business-Website-Template",
+      "sha": "d8ffae02e09deaf3727f909613a380275bbaf0c6",
+      "url": "https://github.com/Shadowstar2/Business-Website-Template/commit/d8ffae02e09deaf3727f909613a380275bbaf0c6"
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Finalize generic template copy and metadata",
+      "project": "business-website-template",
+      "repo": "Business-Website-Template",
+      "sha": "b499d2f7836bc349d1b43932124839b5d8544ec9",
+      "url": "https://github.com/Shadowstar2/Business-Website-Template/commit/b499d2f7836bc349d1b43932124839b5d8544ec9"
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Update email address in footer component",
+      "project": "business-website-template",
+      "repo": "Business-Website-Template",
+      "sha": "48d17d2f0cf9d7e30dbd1d949b4837a712763344",
+      "url": "https://github.com/Shadowstar2/Business-Website-Template/commit/48d17d2f0cf9d7e30dbd1d949b4837a712763344"
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Link developer credit to placeholder email",
+      "project": "business-website-template",
+      "repo": "Business-Website-Template",
+      "sha": "c11a2706fc13596e0a8df2b640b85a937ac152b7",
+      "url": "https://github.com/Shadowstar2/Business-Website-Template/commit/c11a2706fc13596e0a8df2b640b85a937ac152b7"
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Add developer credit to footer",
+      "project": "business-website-template",
+      "repo": "Business-Website-Template",
+      "sha": "2a2c3b90607a5f0d51c480ea77010047f743b8fe",
+      "url": "https://github.com/Shadowstar2/Business-Website-Template/commit/2a2c3b90607a5f0d51c480ea77010047f743b8fe"
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Require Terms agreement at login and clarify proxy errors",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "97f3ac24776ce8e50795b7c706b55b2252e556df",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/97f3ac24776ce8e50795b7c706b55b2252e556df"
+    },
+    {
+      "date": "2026-11-28",
+      "text": "Use actionable contact link placeholders",
+      "project": "business-website-template",
+      "repo": "Business-Website-Template",
+      "sha": "8aa5d269459385910ed1aad3661bed2092df3dd8",
+      "url": "https://github.com/Shadowstar2/Business-Website-Template/commit/8aa5d269459385910ed1aad3661bed2092df3dd8"
+    },
+    {
+      "date": "2026-11-28",
+      "text": "Convert business site into reusable template",
+      "project": "business-website-template",
+      "repo": "Business-Website-Template",
+      "sha": "229a17eaed645299acc45bf28fc421483f80c22d",
+      "url": "https://github.com/Shadowstar2/Business-Website-Template/commit/229a17eaed645299acc45bf28fc421483f80c22d"
+    },
+    {
+      "date": "2026-11-28",
+      "text": "feat: mobile-first Call/Text/Email local service template",
+      "project": "business-website-template",
+      "repo": "Business-Website-Template",
+      "sha": "51cc623bcd95eb85e08b6bb80e4e558ab5a74735",
+      "url": "https://github.com/Shadowstar2/Business-Website-Template/commit/51cc623bcd95eb85e08b6bb80e4e558ab5a74735"
+    },
+    {
+      "date": "2026-11-28",
+      "text": "Added MIT license",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "0a842a41a1ac12e11a372e22eacb53f95075d3ad",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/0a842a41a1ac12e11a372e22eacb53f95075d3ad"
+    },
+    {
+      "date": "2026-11-27",
+      "text": "Redirect legacy /tos route to /terms",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "5ddd2fc5d3a099f349e7a90d4125ad0ceb327199",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/5ddd2fc5d3a099f349e7a90d4125ad0ceb327199"
+    },
+    {
+      "date": "2026-11-27",
+      "text": "Switch Terms of Service route to /terms",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "ff77eb0cfd3b690b03ef0bcac4cff69a01970e23",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/ff77eb0cfd3b690b03ef0bcac4cff69a01970e23"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Fix Cloudflare Pages /proxy/* target URL forwarding via X-Shadow-Target-Url header (v1.1.3)",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "de55ea227e4d0bf2d32082f13a3e1e8c8aab7f3b",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/de55ea227e4d0bf2d32082f13a3e1e8c8aab7f3b"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Route Cloudflare Pages /proxy/* via query parameter to prevent slash-collapse SPA fallback",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "15a2d36a70b85dc55346cedbe9b3079d012b4779",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/15a2d36a70b85dc55346cedbe9b3079d012b4779"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Fix Cloudflare Pages /proxy/* routing via _routes.json and functions/[[path]].ts",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "c1f1e6e03bd9c97c1361a5308ef244af95aca5e7",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/c1f1e6e03bd9c97c1361a5308ef244af95aca5e7"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Release v1.1.3: Fix Cloudflare Pages (*.pages.dev) proxy routing support",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "e76303bb8e711bfb85e32e1a08922f9d747874d1",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/e76303bb8e711bfb85e32e1a08922f9d747874d1"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Fix Cloudflare Pages static HTML resolution in functions/[[path]].ts without touching Workers",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "d7624618a5f9a6c6c5670bd36d486e9ef96ca189",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/d7624618a5f9a6c6c5670bd36d486e9ef96ca189"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Update Quick Links order with Mojeek Browser, Duck.ai, YouTube, Wikipedia, and GitHub",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "55e60612383d4bd04bd0bae07a0f64fa65d0d6a6",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/55e60612383d4bd04bd0bae07a0f64fa65d0d6a6"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Fix vertical centering of announcement dismiss button using top/bottom auto margins",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "dc9c5cdd6f2769b49622b0521e26d972ed06e1e3",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/dc9c5cdd6f2769b49622b0521e26d972ed06e1e3"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Center dismiss X icon inside announcement banner button",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "549da2429c69d9bd109d5977fd33b2b76206232e",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/549da2429c69d9bd109d5977fd33b2b76206232e"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Center announcement banner text and release v1.1.2",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "8a3c02d84a2d7f1b1c9eaa7c8416cf0e93462722",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/8a3c02d84a2d7f1b1c9eaa7c8416cf0e93462722"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Consolidate release notes under v1.1.1",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "96ebbc118159245093dc43c0e53c277d65839e7e",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/96ebbc118159245093dc43c0e53c277d65839e7e"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Update Changelog with v1.1.1 and v1.1.2 patch releases",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "1a3abfa4edc87c9c80d43944485b70a9949ef8c9",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/1a3abfa4edc87c9c80d43944485b70a9949ef8c9"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Add configurable auto-expiring top announcement banner to main site",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "eb9ce529941556873476dc446aa7a3dd514dd871",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/eb9ce529941556873476dc446aa7a3dd514dd871"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Bypass Worker for passive static media with automatic proxy fallback while keeping PDFs/CSS/JS/fonts proxied",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "7a8de644d2ea999739139832feaaab444518ed38",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/7a8de644d2ea999739139832feaaab444518ed38"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Add classic-layout Terms of Service (/tos) and Changelog (/changelog) pages with back navigation and footer links",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "26f52152cd38f61efa869eb37273239cd8187d85",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/26f52152cd38f61efa869eb37273239cd8187d85"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Update tagline, center input prompt, and standardize Quick Links on Mojeek",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "98e728cdee9346d104ce40968c48f69d8dd71d52",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/98e728cdee9346d104ce40968c48f69d8dd71d52"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Remove Brave Search and standardize on Mojeek for search browsing",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "6880ce3dd475090a88c52546d26cb7e12a4595b7",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/6880ce3dd475090a88c52546d26cb7e12a4595b7"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Replace blocked DuckDuckGo search with Mojeek/Brave Search and fix GitHub top header layout",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "9351bef0f37722117b028095c98a9b16705e5418",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/9351bef0f37722117b028095c98a9b16705e5418"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Forward target Set-Cookie headers to pass DuckDuckGo CAPTCHA, add Brave Search, and fix GitHub JS/CSS assets",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "12fe6439dbb369093830060941760a6d5dd7a30f",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/12fe6439dbb369093830060941760a6d5dd7a30f"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Use DuckDuckGo HTML for clean search browsing and preserve fragment/SVG #hrefs to fix top embeds",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "df9105a18338a785069552a0e0503529ce98acd2",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/df9105a18338a785069552a0e0503529ce98acd2"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Tag v1.0.0, stack Edge Relay badge above title, update Quick Links, and add search browsing + CAPTCHA support",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "27ea260fe397b341b57f152954c8b9ca4fd2b698",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/27ea260fe397b341b57f152954c8b9ca4fd2b698"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Fix self-referencing proxy URLs on Wikipedia search and preserve /proxy/ prefix in history.pushState for YouTube",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "a7663986306d8374345c4e7ae701ed56afb61dd6",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/a7663986306d8374345c4e7ae701ed56afb61dd6"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Fix recursive /proxy/ redirect loops, GitHub assets, YouTube headers, and add sparkling title + Quick Links",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "422fb9de04681547c24832906641be3b66a1f68a",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/422fb9de04681547c24832906641be3b66a1f68a"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Clean rewrite of proxy engine with path-based routing while preserving UI and auth",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "f819d8ae3152ecdd80423c4fd6a02c28049e1f70",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/f819d8ae3152ecdd80423c4fd6a02c28049e1f70"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Optimize for 2-3 CCU, strip SRI integrity attributes for GitHub, trap all SPA links, and fix YouTube headers",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "8d8b60d35d0c9a0575335a2b313931590f864ae3",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/8d8b60d35d0c9a0575335a2b313931590f864ae3"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Fix HTMLRewriter srcset/img/link rewriting, Referer fallback, and YouTube API Origin headers",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "f73feb6280dd039463dcbdb3a1018e590a8099fd",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/f73feb6280dd039463dcbdb3a1018e590a8099fd"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Fix ERR_TOO_MANY_REDIRECTS on /login by disabling ASSETS clean-URL redirects",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "c4c3434ed00bb48a6d52ab492d948d4f2ec0c0a7",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/c4c3434ed00bb48a6d52ab492d948d4f2ec0c0a7"
+    },
+    {
+      "date": "2026-11-26",
+      "text": "Rewrite cookie auth to session-only HMAC timestamp tokens",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "1f8456098c027e713114ed4356ded318985ae9b9",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/1f8456098c027e713114ed4356ded318985ae9b9"
+    },
+    {
+      "date": "2026-11-25",
+      "text": "Fix asset rewriting, Referer fallback, link trapping, and friendly error pages",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "7369e92a64004c7eaaf090c624b5cfd6da52aa9e",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/7369e92a64004c7eaaf090c624b5cfd6da52aa9e"
+    },
+    {
+      "date": "2026-11-25",
+      "text": "Fix link escape navigation, simplify 1h auth cookie, update gradient, and add friendly error pages",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "5ee38f8aff75f089cdc88274547f791a55772cf3",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/5ee38f8aff75f089cdc88274547f791a55772cf3"
+    },
+    {
+      "date": "2026-11-25",
+      "text": "Fix login invalidation on restart, #3939FF-#782AD4 gradient, Cookie Clicker/YouTube paths, and user-friendly error pages",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "744844cf57ff8ef442d3ec3b7825670d265e6b72",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/744844cf57ff8ef442d3ec3b7825670d265e6b72"
+    },
+    {
+      "date": "2026-11-25",
+      "text": "Enforce login gate via run_worker_first, clean Shadow Proxy UI, and fix YouTube API POSTs",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "9cc17db4c59224065eba24c76694c346311d24fb",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/9cc17db4c59224065eba24c76694c346311d24fb"
+    },
+    {
+      "date": "2026-11-25",
+      "text": "Add separate 1h login gate, HTMLRewriter YouTube fixes, and Pages support",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "1b12d11fb6c7020ad6dcd281befaf9e4ffa2bc90",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/1b12d11fb6c7020ad6dcd281befaf9e4ffa2bc90"
+    },
+    {
+      "date": "2026-11-25",
+      "text": "Initial Cloudflare URL proxy",
+      "project": "cloudflare-proxy",
+      "repo": "Cloudflare-Proxy",
+      "sha": "b7931f9bd40d5c1ce49008ff9e9ed414d172d599",
+      "url": "https://github.com/Shadowstar2/Cloudflare-Proxy/commit/b7931f9bd40d5c1ce49008ff9e9ed414d172d599"
+    },
+    {
+      "date": "2026-11-25",
+      "text": "Add scheduled auto-broadcasts and Velocity sound support (v1.3.0)",
+      "project": "simplebroadcast",
+      "repo": "SimpleBroadcast",
+      "sha": "5a4946d0d87ecc3c0d49a9ceccaf19cf0c3b3ca6",
+      "url": "https://github.com/Shadowstar2/SimpleBroadcast/commit/5a4946d0d87ecc3c0d49a9ceccaf19cf0c3b3ca6"
+    },
+    {
+      "date": "2026-11-22",
+      "text": "Update author to Shadowstar2 and add startup log with repo URL (v1.2.4)",
+      "project": "simplebroadcast",
+      "repo": "SimpleBroadcast",
+      "sha": "10d83a299d41adc0e9db9a5430db7ab3cba5ffa4",
+      "url": "https://github.com/Shadowstar2/SimpleBroadcast/commit/10d83a299d41adc0e9db9a5430db7ab3cba5ffa4"
+    },
+    {
+      "date": "2026-11-22",
+      "text": "Update project license",
+      "project": "simplebroadcast",
+      "repo": "SimpleBroadcast",
+      "sha": "002bf54ace8b8d380956b602d57e300a3ac18a77",
+      "url": "https://github.com/Shadowstar2/SimpleBroadcast/commit/002bf54ace8b8d380956b602d57e300a3ac18a77"
+    },
+    {
+      "date": "2026-11-22",
+      "text": "Add pluginManagement repositories to settings.gradle.kts for CI plugin resolution",
+      "project": "simplebroadcast",
+      "repo": "SimpleBroadcast",
+      "sha": "42276f3ea0d914c553aa6d5029f180ebd2f5e119",
+      "url": "https://github.com/Shadowstar2/SimpleBroadcast/commit/42276f3ea0d914c553aa6d5029f180ebd2f5e119"
+    },
+    {
+      "date": "2026-11-22",
+      "text": "Enforce strict default-deny permissions across Paper & Velocity (v1.2.3)",
+      "project": "simplebroadcast",
+      "repo": "SimpleBroadcast",
+      "sha": "1b2d4bea26fa93d5f86c1cd71daba986f8142c80",
+      "url": "https://github.com/Shadowstar2/SimpleBroadcast/commit/1b2d4bea26fa93d5f86c1cd71daba986f8142c80"
+    },
+    {
+      "date": "2026-11-20",
+      "text": "Update Velocity module for v1.2.2: native /sbv alias & live Brigadier refresh on reload",
+      "project": "simplebroadcast",
+      "repo": "SimpleBroadcast",
+      "sha": "62036a08246ffd5a873440b9349ab627fc8a394c",
+      "url": "https://github.com/Shadowstar2/SimpleBroadcast/commit/62036a08246ffd5a873440b9349ab627fc8a394c"
+    },
+    {
+      "date": "2026-11-20",
+      "text": "Add trusted-users config and unified hasAccess check (v1.2.1)",
+      "project": "simplebroadcast",
+      "repo": "SimpleBroadcast",
+      "sha": "7205725e7f0dbe096e87d38f2a9a6a139fa82f2d",
+      "url": "https://github.com/Shadowstar2/SimpleBroadcast/commit/7205725e7f0dbe096e87d38f2a9a6a139fa82f2d"
+    },
+    {
+      "date": "2026-11-20",
+      "text": "Rewrite SimpleBroadcast to idiomatic Kotlin 2.1 (v1.2.0)",
+      "project": "simplebroadcast",
+      "repo": "SimpleBroadcast",
+      "sha": "cf2ba12207721da5ead4e62b95605a0dd5ac41f4",
+      "url": "https://github.com/Shadowstar2/SimpleBroadcast/commit/cf2ba12207721da5ead4e62b95605a0dd5ac41f4"
+    },
+    {
+      "date": "2026-11-20",
+      "text": "Convert project to multi-module Gradle Kotlin DSL (paper & velocity) v1.1.0",
+      "project": "simplebroadcast",
+      "repo": "SimpleBroadcast",
+      "sha": "8257b20015bb15f3a04bf0b8efbb0f17e8cf96d6",
+      "url": "https://github.com/Shadowstar2/SimpleBroadcast/commit/8257b20015bb15f3a04bf0b8efbb0f17e8cf96d6"
+    },
+    {
+      "date": "2026-11-20",
+      "text": "Update SimpleBroadcast to v1.0.1: sound support, console PAPI, explicit permission check, tab-completion",
+      "project": "simplebroadcast",
+      "repo": "SimpleBroadcast",
+      "sha": "ed95cef2f83c80beddabf2a4061be43e0c598e06",
+      "url": "https://github.com/Shadowstar2/SimpleBroadcast/commit/ed95cef2f83c80beddabf2a4061be43e0c598e06"
+    },
+    {
+      "date": "2026-11-20",
+      "text": "Add GitHub Actions release workflow for Java 21 builds",
+      "project": "simplebroadcast",
+      "repo": "SimpleBroadcast",
+      "sha": "3859995ad9b8ee808c53ea4d6c2bc754a12bd2ba",
+      "url": "https://github.com/Shadowstar2/SimpleBroadcast/commit/3859995ad9b8ee808c53ea4d6c2bc754a12bd2ba"
+    },
+    {
+      "date": "2026-11-20",
+      "text": "Initial commit: SimpleBroadcast plugin with MiniMessage & PlaceholderAPI support",
+      "project": "simplebroadcast",
+      "repo": "SimpleBroadcast",
+      "sha": "b9f043411c373e8e57157ef376fccc55884c5781",
+      "url": "https://github.com/Shadowstar2/SimpleBroadcast/commit/b9f043411c373e8e57157ef376fccc55884c5781"
     },
     {
       "date": "2025-02-18",
