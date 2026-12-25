@@ -3,9 +3,9 @@ import SectionHeading from './SectionHeading';
 import { projectPages } from '../pages/projects/index';
 
 const focus = [
+  { project: 'chromoly', phase: 'Zero-copy Rust FFM bridge · v1.0.0' },
   { project: 'quantum-mind-research', phase: 'Integrity decay sweeps · cutoff 0.15' },
-  { project: 'cipher', phase: 'Wave Lab + Secure Mode · v1.1.1' },
-  { project: 'shadow-proxy', phase: '1h session lifecycle · v1.4' }
+  { project: 'cipher', phase: 'Wave Lab + Secure Mode · v1.1.1' }
 ];
 
 export default function CurrentlyBuilding() {

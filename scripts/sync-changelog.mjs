@@ -11,6 +11,7 @@ const REPO_TO_PROJECT_SLUG = {
   simplebroadcast: 'simplebroadcast',
   'quantum-mind-research': 'quantum-mind-research',
   'cloudflare-proxy': 'shadow-proxy',
+  chromoly: 'chromoly',
   portfolio: 'portfolio'
 };
 

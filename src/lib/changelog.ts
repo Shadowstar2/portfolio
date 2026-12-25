@@ -14,10 +14,12 @@ const REPO_TO_PROJECT_SLUG: Record<string, string> = {
   simplebroadcast: 'simplebroadcast',
   'quantum-mind-research': 'quantum-mind-research',
   'cloudflare-proxy': 'shadow-proxy',
+  chromoly: 'chromoly',
   portfolio: 'portfolio'
 };
 
 const KNOWN_PROJECT_SLUGS = new Set([
+  'chromoly',
   'shadow-proxy',
   'cipher',
   'quantum-mind-research',
