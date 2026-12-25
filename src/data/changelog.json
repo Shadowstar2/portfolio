@@ -1,6 +1,502 @@
 {
-  "lastSyncedAt": "2026-12-25T00:53:06.732Z",
+  "lastSyncedAt": "2026-12-25T19:59:13.904Z",
   "entries": [
+    {
+      "date": "2026-12-25",
+      "text": "test(compute): add parity, reuse, and bounds tests for slab staging",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "406ae787f0c16726dc801385b9f241da79ce2316",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/406ae787f0c16726dc801385b9f241da79ce2316"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "perf: use bulk MemorySegment.copy for slab transfers",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "4cb88ab2e713ed1bcc296a9b77eacfd0060e9501",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/4cb88ab2e713ed1bcc296a9b77eacfd0060e9501"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "docs: document /chromoly bench rays and entities subcommands",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "19316bdd73a5d317012f488f7ef1406a1f60f553",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/19316bdd73a5d317012f488f7ef1406a1f60f553"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "test(commands): add moving-entity determinism, validation, and parity tests",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "296f7edf5003e4ff3b91a8645ce071cd24c180d1",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/296f7edf5003e4ff3b91a8645ce071cd24c180d1"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat(commands): split /chromoly bench into rays and entities subcommands",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "f8a3295336b24a2784b49b3143d78c215ea8fee9",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/f8a3295336b24a2784b49b3143d78c215ea8fee9"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat(protocol): add EntityAabb layout and RaycastService entity batching",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "abf9428f5eb691e9d8f7a52a1cc661ab88feb3b1",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/abf9428f5eb691e9d8f7a52a1cc661ab88feb3b1"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat(rust-core): add MSG_BATCH_RAYCAST_ENTITIES and 56-byte EntityAabb",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "b12cc93a499a0c0ba33c369b3cf5332efd29dd5d",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/b12cc93a499a0c0ba33c369b3cf5332efd29dd5d"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "fix(ffi): guard devRelease fallback to host platform and skip cargo in CI",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "4d40d5e96045a19962c273cf23df173e6eda2d8f",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/4d40d5e96045a19962c273cf23df173e6eda2d8f"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "docs: document Linux/Windows release bundling and Linux flags",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "9a0f5c7e64c02439dfd71006b0ec05894d0c9095",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/9a0f5c7e64c02439dfd71006b0ec05894d0c9095"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "test(ffi): verify missing platform returns null cleanly",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "842d2a9e995a1a863d651fc8986442a6a4b084d7",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/842d2a9e995a1a863d651fc8986442a6a4b084d7"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "fix(plugin): log platform name and disable cleanly on missing native",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "43dd82e43446a1a35770fa33a97e375d9727b8ba",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/43dd82e43446a1a35770fa33a97e375d9727b8ba"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "ci: build Linux and Windows natives into single Shadow JAR artifact",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "096a1025c2b5e9f5f012096c7d7815759c1493cc",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/096a1025c2b5e9f5f012096c7d7815759c1493cc"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "chore: add MIT license",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "64f9eb2e7b08845fe9781e1ff1a07e706fe876e0",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/64f9eb2e7b08845fe9781e1ff1a07e706fe876e0"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "chore: exclude PowerShell helper script from Linguist stats",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "edc53439e6ccbbaacb6861c45c9d08b53345f15a",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/edc53439e6ccbbaacb6861c45c9d08b53345f15a"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "docs: document config.yml, /chromoly reload, and granular permissions",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "2d6e6b3e7c45c3ba198284d9ab144d47bd30eed5",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/2d6e6b3e7c45c3ba198284d9ab144d47bd30eed5"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "test(config): add config validation, diff detection, and permission tests",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "3c2d5f018c7a2bac8b154598823e874489d8d4c4",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/3c2d5f018c7a2bac8b154598823e874489d8d4c4"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat(commands): add Spark-style cards, /chromoly reload, and config wiring",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "dabb1d8f27052d0164e2563f20de6d8d59a0f15b",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/dabb1d8f27052d0164e2563f20de6d8d59a0f15b"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat(config): add config.yml, validation model, and granular permissions",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "61ec8ddcd96a4ad2aa2107c9f2cc40bbb9ce496e",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/61ec8ddcd96a4ad2aa2107c9f2cc40bbb9ce496e"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "docs: document GC hygiene and split benchmark timing metrics",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "0e64b2cee389d1820a6078db77b03351b1b9ba3a",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/0e64b2cee389d1820a6078db77b03351b1b9ba3a"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "test(commands): verify main-thread and round-trip benchmark stats",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "7de1e48d493bf9be32942768528167900c1ea22e",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/7de1e48d493bf9be32942768528167900c1ea22e"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat(commands): split main-thread vs round-trip timing with GC hygiene",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "9b3d3202c38ed31c3e57e34f11a492a8410c03eb",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/9b3d3202c38ed31c3e57e34f11a492a8410c03eb"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "docs: document 512-AABB slab benchmark and MiniMessage formatting",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "dd6a9e2b4c2f09fabf676bf4033b16292d59dfb3",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/dd6a9e2b4c2f09fabf676bf4033b16292d59dfb3"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "test(commands): add multi-AABB parity, budget %, and alloc rate assertions",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "12ea1e3d59c985f470eb2e8766aa501cd5c28cfa",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/12ea1e3d59c985f470eb2e8766aa501cd5c28cfa"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat(commands): add 512-AABB bench, budget %, alloc rate, and MiniMessage UI",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "4f7039e06a08f398afa978cb43d9220a045d818f",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/4f7039e06a08f398afa978cb43d9220a045d818f"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat(rust-core): add deterministic 512-AABB multi-entity slab raycasting",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "c3ffad5e766367520861fa0bf7a1b59b36fcecc6",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/c3ffad5e766367520861fa0bf7a1b59b36fcecc6"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "fix(ffi): retain SymbolLookup in Arena.global() to prevent DLL unload crash",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "730ccd12016c4a8f2398e93014e5599607e0f088",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/730ccd12016c4a8f2398e93014e5599607e0f088"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "docs: document /chromoly bench, native-access guard, and JDK_JAVA_OPTIONS fallback",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "2f5a78a8ce5e951415f7df292477645dcdf6462f",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/2f5a78a8ce5e951415f7df292477645dcdf6462f"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "test(commands): add benchmark math, validation, and JVM-vs-Rust parity tests",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "03ffac27a7c07db8b4289ea72f14dbcd33cc8a6e",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/03ffac27a7c07db8b4289ea72f14dbcd33cc8a6e"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat(commands): add Brigadier /chromoly bench command and native-access guard",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "153c60bacda875c9eaba147f02f49f6088d24122",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/153c60bacda875c9eaba147f02f49f6088d24122"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "chore(manifest): add Enable-Native-Access attribute and chromoly.admin permission",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "8a9139edd51b8f0876843de7d31d19ce3c2fcbc1",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/8a9139edd51b8f0876843de7d31d19ce3c2fcbc1"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "docs: document single-JAR build, multi-arch bundling, and extraction",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "cd5dfa94cedaa6cbe3ea242494d214ecb8878bde",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/cd5dfa94cedaa6cbe3ea242494d214ecb8878bde"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "test: add embedded native extraction tests and update parity test",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "d1f97816e6278f9d2b4117500618476fbb86ef32",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/d1f97816e6278f9d2b4117500618476fbb86ef32"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat(ffi): extract embedded native library with SHA-256 verification",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "ee27d91568ddadaafb064fda8537154bf105e995",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/ee27d91568ddadaafb064fda8537154bf105e995"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "chore(build): bundle rust-core cdylib into Shadow JAR and lock Cargo deps",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "44bee9370a15e896fb13e33bc32ff7949acc877b",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/44bee9370a15e896fb13e33bc32ff7949acc877b"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "docs: add README, changelog, and Paper launch script",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "8c74e024141a5d6cd353b576ed624348c944d9fe",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/8c74e024141a5d6cd353b576ed624348c944d9fe"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "test: add SPSC wrap-around, epoch rejection, and layout parity tests",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "bb460369930f5f016626a0723401c614f126a98e",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/bb460369930f5f016626a0723401c614f126a98e"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat(kotlin): implement FFM protocol, SPSC runtime, and ChromolyPlugin",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "92a8292bcc004dfea175e56ed6069b65aad61508",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/92a8292bcc004dfea175e56ed6069b65aad61508"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat(rust-core): implement SPSC ring, Rayon raycaster, and FFI exports",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "50bb9ad6e52d6f8713ed0bd86b75bff098736372",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/50bb9ad6e52d6f8713ed0bd86b75bff098736372"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "chore: scaffold Gradle, Paper 1.21 manifest, and Rust cdylib build",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "904b260cd24365e020893f5bd4057dff7efa128c",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/904b260cd24365e020893f5bd4057dff7efa128c"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: add Chromoly project page, diagram, and changelog integration",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "0fbc0d792da3a1c20bd43692192a792b5d62d9d7",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/0fbc0d792da3a1c20bd43692192a792b5d62d9d7"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "style: match GitHub and pagination box brightness to live website button",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "1f2ae1125eb3d9b80a7f3a6fd0dd9177ad6c49c8",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/1f2ae1125eb3d9b80a7f3a6fd0dd9177ad6c49c8"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: paginate individual project changelogs at 12 entries per page",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "8eb134bc5adcab9d4f40b2111f6d92b260576e92",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/8eb134bc5adcab9d4f40b2111f6d92b260576e92"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: include Cloudflare-Proxy commits under shadow-proxy in changelogs",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "a65729acec6c0887c73b2346d535ff5a57e160de",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/a65729acec6c0887c73b2346d535ff5a57e160de"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: add Discord/Minecraft handle and database tools to About and Tools",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "bee732b7126b05ac2017259523dc993236ebd974",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/bee732b7126b05ac2017259523dc993236ebd974"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: link project repos and websites and exclude Cloudflare-Proxy from changelogs",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "a7e4068bac24ea063ee5f4154c8438b6a52ca9c6",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/a7e4068bac24ea063ee5f4154c8438b6a52ca9c6"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: paginate changelog at 50 entries and remove static fallbacks",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "5a3e77a65c314950d8e2a2020b8096d9daacc510",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/5a3e77a65c314950d8e2a2020b8096d9daacc510"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "chore: sync weekly changelog snapshot",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "7e65f1688e3cb552dcb6f869aeddf9aa563ba178",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/7e65f1688e3cb552dcb6f869aeddf9aa563ba178"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "style: replace native selects with theme-matched CustomSelect menus",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "dd2aa43f5f8efe92e575bc4178e2b84218ba42da",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/dd2aa43f5f8efe92e575bc4178e2b84218ba42da"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: add centered daily date dividers in message list",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "b00adf6b7329e804fa87f4b42386c7b114b40a6a",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/b00adf6b7329e804fa87f4b42386c7b114b40a6a"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "style: rename Developer Console and move flatter message actions beside bubbles",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "30ebbf03a0a98d130f313b716afa60bf0a85fbc0",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/30ebbf03a0a98d130f313b716afa60bf0a85fbc0"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "style: group consecutive messages, float hover actions, and update header subtitle",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "86a93bc99e0e6a38709f439ffc5e7612a1281280",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/86a93bc99e0e6a38709f439ffc5e7612a1281280"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "fix: enable vertical scrolling inside modals",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "c9bb874f65342a6618dedb0e99e0ffea6d1f887b",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/c9bb874f65342a6618dedb0e99e0ffea6d1f887b"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: add clickable user profile cards and editable bios",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "a50f8b97ec9e4c905b1563e1f39072d75c4a005d",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/a50f8b97ec9e4c905b1563e1f39072d75c4a005d"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: allow superadmin to leave admin-joined DMs",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "0c2750b23a5b710e681d9faa5e16d46712168558",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/0c2750b23a5b710e681d9faa5e16d46712168558"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: grant hardcoded shadowstardev SUDO permissions across all groups",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "3dcea71d8ae32137fcf44c232a4bc1c39901eb3e",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/3dcea71d8ae32137fcf44c232a4bc1c39901eb3e"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: add developer superadmin permissions and admin console",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "0ddeda83b900905cb1fe320948a2a999f72d7df8",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/0ddeda83b900905cb1fe320948a2a999f72d7df8"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "style: move status selector to dedicated bar above user panel",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "5bda0381be4705669d700af38638c72af236253d",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/5bda0381be4705669d700af38638c72af236253d"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: add friend requests and user status selector",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "210ca91ee1189dd1db0b63185d0e0b0da137eea1",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/210ca91ee1189dd1db0b63185d0e0b0da137eea1"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: add group permissions, chat settings, leave button, and friends list",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "648cb5e56e6a8ff85b4424a48c4290659acce727",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/648cb5e56e6a8ff85b4424a48c4290659acce727"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: add @user and @everyone mentions with autocomplete",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "85e2889f0a7d93cb58481617780c1253ba52d6a2",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/85e2889f0a7d93cb58481617780c1253ba52d6a2"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: split onboarding into display name, avatar, and tips steps",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "f1da679ada2ee7caf52cb2f0253c7d4fd667c0ff",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/f1da679ada2ee7caf52cb2f0253c7d4fd667c0ff"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: add two-step onboarding modal for new users",
+      "project": "simplechat-lite",
+      "repo": "SimpleChat-Lite",
+      "sha": "ee2317e1e145c267bf9feef990cb4463599fc27c",
+      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/ee2317e1e145c267bf9feef990cb4463599fc27c"
+    },
     {
       "date": "2026-12-25",
       "text": "feat: add automated GitHub changelog with weekly snapshot and /changelog page",
