@@ -1,5 +1,6 @@
 import LogList from '../../components/LogList';
 import SideBox from '../../components/SideBox';
+import { useProjectChangelog } from '../../lib/changelog';
 import type { ProjectMeta } from '../../types';
 
 export const metadata: ProjectMeta = {
@@ -27,13 +28,9 @@ const secureDetails = [
   ['Payload', 'Versioned cpro1. Base64url payload; wrong keys and modified ciphertext fail authentication.'],
   ['Key handling', 'Keys remain in component memory; text and key processing stay on the client. Secure Mode needs HTTPS or localhost.']
 ];
-const changelog = [
-  {date:'2026-12-20',text:'Added a security policy and clarified vulnerability reporting scope.',project:metadata.slug},
-  {date:'2026-12-19',text:'Released Secure Mode with PBKDF2-SHA256, AES-256-GCM, versioned Base64url payloads, and tamper detection.',project:metadata.slug},
-  {date:'2026-12-14',text:'Released the four-stage educational Wave Encryption Lab.',project:metadata.slug}
-];
 
 export default function Cipher() {
+  const { entries: changelog } = useProjectChangelog(metadata.slug);
   return <div className="grid gap-9 pt-7 lg:grid-cols-[minmax(0,1fr)_245px]">
     <div className="text-slate-300">
       <section className="mb-9"><h2 className="mb-3 text-lg font-semibold">The four-stage Wave Lab</h2><ol className="list-decimal space-y-2 pl-5 text-sm leading-6 text-slate-400">{stages.map(stage=><li key={stage}>{stage}</li>)}</ol></section>

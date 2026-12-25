@@ -20,6 +20,14 @@ export interface ChangeLogEntry {
   date: string;
   text: string;
   project: string;
+  sha?: string;
+  repo?: string;
+  url?: string;
+}
+
+export interface ChangelogSnapshot {
+  lastSyncedAt: string | null;
+  entries: ChangeLogEntry[];
 }
 
 export interface ProjectPageRecord {

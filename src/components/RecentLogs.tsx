@@ -1,18 +1,28 @@
+import { Link } from 'react-router-dom';
+import { getEntryHref, useChangelog } from '../lib/changelog';
 import LogList from './LogList';
-import { quantumMindResearchUpdates } from './QuantumMindResearchChangelog';
 import SectionHeading from './SectionHeading';
 
+const HOME_LOG_LIMIT = 12;
+
 export default function RecentLogs() {
-  return <section className="border-t border-line py-9">
-    <SectionHeading title="Recent logs" note="Changelog / latest first"/>
-    <LogList items={[
-      { date: '2026-12-22', text: 'Released SimpleChat Lite v1.0.0', project: 'simplechat-lite' },
-      { date: '2026-12-22', text: 'Fixed stale messages when switching chats in SimpleChat Lite', project: 'simplechat-lite' },
-      { date: '2026-12-21', text: 'Started development of SimpleChat Lite', project: 'simplechat-lite' },
-      { date: '2026-12-20', text: 'Added a security policy and clarified vulnerability reporting for Cipher', project: 'cipher' },
-      { date: '2026-12-19', text: 'Released Cipher Secure Mode with AES-256-GCM authenticated encryption', project: 'cipher' },
-      ...quantumMindResearchUpdates,
-      { date: '2025-02-18', text: 'Tightened the Shadow Proxy session lifecycle', project: 'shadow-proxy' }
-    ]} projectHref={item => '/projects/' + item.project}/>
-  </section>;
+  const { entries } = useChangelog();
+  const visibleEntries = entries.slice(0, HOME_LOG_LIMIT);
+
+  return (
+    <section className="border-t border-line py-9">
+      <SectionHeading
+        title="Recent logs"
+        action={
+          <Link
+            className="font-mono text-[9px] uppercase tracking-wider text-slate-400 transition-colors hover:text-white"
+            to="/changelog"
+          >
+            Show more ({entries.length}) →
+          </Link>
+        }
+      />
+      <LogList items={visibleEntries} projectHref={getEntryHref} />
+    </section>
+  );
 }

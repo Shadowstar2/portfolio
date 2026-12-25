@@ -1,0 +1,50 @@
+{
+  "lastSyncedAt": null,
+  "entries": [
+    {
+      "date": "2026-12-22",
+      "text": "Released SimpleChat Lite v1.0.0",
+      "project": "simplechat-lite"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Clear stale messages when switching chats so the selected conversation opens at the bottom.",
+      "project": "simplechat-lite"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Started development of SimpleChat Lite",
+      "project": "simplechat-lite"
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Added a security policy and clarified vulnerability reporting for Cipher",
+      "project": "cipher"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Released Cipher Secure Mode with AES-256-GCM authenticated encryption",
+      "project": "cipher"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Released the four-stage educational Wave Encryption Lab.",
+      "project": "cipher"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Ran Quantum Mind integrity decay sweeps at a 0.15 cutoff",
+      "project": "quantum-mind-research"
+    },
+    {
+      "date": "2025-02-18",
+      "text": "Tightened the Shadow Proxy session lifecycle",
+      "project": "shadow-proxy"
+    },
+    {
+      "date": "2025-01-30",
+      "text": "Moved relay routing into the edge request path.",
+      "project": "shadow-proxy"
+    }
+  ]
+}
