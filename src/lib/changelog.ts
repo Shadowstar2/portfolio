@@ -147,14 +147,19 @@ async function fetchDeltaCommits(): Promise<ChangeLogEntry[]> {
     );
 
     const sinceMs = snapshot.lastSyncedAt ? Date.parse(snapshot.lastSyncedAt) : 0;
+    const snapshotRepos = new Set(
+      snapshot.entries
+        .map(entry => (entry.repo ?? entry.project ?? '').toLowerCase())
+        .filter(Boolean)
+    );
     const reposToFetch = repos.filter(repo => {
       if (repo.fork) return false;
-      if (!sinceMs) return true;
+      if (!sinceMs || !snapshotRepos.has(repo.name.toLowerCase())) return true;
       return Date.parse(repo.pushed_at) > sinceMs;
     });
 
     const perRepo = await Promise.all(
-      reposToFetch.map(repo => fetchRepoCommits(repo.name, snapshot.lastSyncedAt))
+      reposToFetch.map(repo => fetchRepoCommits(repo.name, null))
     );
     const liveEntries = perRepo.flat();
     writeCache(liveEntries);

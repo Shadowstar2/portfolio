@@ -102,15 +102,23 @@ function mergeEntries(incoming, existing) {
 async function main() {
   const raw = await fs.readFile(snapshotPath, 'utf8');
   const snapshot = JSON.parse(raw);
+  const existing = snapshot.entries ?? [];
   const since = snapshot.lastSyncedAt ?? null;
   const sinceMs = since ? Date.parse(since) : 0;
+  const syncedRepos = new Set(
+    existing.map(entry => (entry.repo ?? entry.project ?? '').toLowerCase()).filter(Boolean)
+  );
 
   const repos = await fetchAllPublicRepos();
-  const reposToSync = repos.filter(repo => !sinceMs || Date.parse(repo.pushed_at) > sinceMs);
+  const reposToSync = repos.filter(repo => {
+    const isSynced = syncedRepos.has(repo.name.toLowerCase());
+    if (!isSynced || !sinceMs) return true;
+    return Date.parse(repo.pushed_at) > sinceMs;
+  });
 
   const fetched = [];
   for (const repo of reposToSync) {
-    const repoCommits = await fetchRepoCommits(repo.name, since);
+    const repoCommits = await fetchRepoCommits(repo.name, null);
     fetched.push(...repoCommits);
   }
 

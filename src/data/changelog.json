@@ -1,6 +1,86 @@
 {
-  "lastSyncedAt": "2026-12-26T01:17:33.291Z",
+  "lastSyncedAt": "2026-12-26T01:22:54.683Z",
   "entries": [
+    {
+      "date": "2026-12-26",
+      "text": "chore: reduce live changelog cache TTL to 2m and sync Vanadium-Anticheat commits",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "02e182027a9f3822f698ea90e9fb14e678fbefb9",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/02e182027a9f3822f698ea90e9fb14e678fbefb9"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat: update Chromoly details and handle empty repos in changelog sync",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "fd32a910cb8e376e946bcb95a54003076b93a2bd",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/fd32a910cb8e376e946bcb95a54003076b93a2bd"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "chore: ignore IDE-generated bin directory",
+      "project": "vanadium-anticheat",
+      "repo": "Vanadium-Anticheat",
+      "sha": "87eeaabc5a2681922426853695d07abc98e26906",
+      "url": "https://github.com/Shadowstar2/Vanadium-Anticheat/commit/87eeaabc5a2681922426853695d07abc98e26906"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "docs: add v1.0.0 README and CHANGELOG",
+      "project": "vanadium-anticheat",
+      "repo": "Vanadium-Anticheat",
+      "sha": "0da629e99ab84b117bcd001f5df9f80b4dcbfd29",
+      "url": "https://github.com/Shadowstar2/Vanadium-Anticheat/commit/0da629e99ab84b117bcd001f5df9f80b4dcbfd29"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "test: add unit tests for profiles, config, pipeline, checks, and Chromoly contract",
+      "project": "vanadium-anticheat",
+      "repo": "Vanadium-Anticheat",
+      "sha": "eafaa471e7917b2c80c779770881a4d37b0910c9",
+      "url": "https://github.com/Shadowstar2/Vanadium-Anticheat/commit/eafaa471e7917b2c80c779770881a4d37b0910c9"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat(plugin): add VanadiumPlugin entrypoint, MiniMessage alerts, and /vanadium command",
+      "project": "vanadium-anticheat",
+      "repo": "Vanadium-Anticheat",
+      "sha": "94635d1c85662626eaa5c1c824724fa1e6d6f448",
+      "url": "https://github.com/Shadowstar2/Vanadium-Anticheat/commit/94635d1c85662626eaa5c1c824724fa1e6d6f448"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat(checks): add Chromoly raycast bridge, Reach/Hitbox/WallHit, BadPackets, and movement hook",
+      "project": "vanadium-anticheat",
+      "repo": "Vanadium-Anticheat",
+      "sha": "f35430612a05f27c85e74f93c28cb8e20c21b106",
+      "url": "https://github.com/Shadowstar2/Vanadium-Anticheat/commit/f35430612a05f27c85e74f93c28cb8e20c21b106"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat(violation): implement buffer-VL pipeline with timed decay and LiteBans provider",
+      "project": "vanadium-anticheat",
+      "repo": "Vanadium-Anticheat",
+      "sha": "cfd23579c80798173f6a6920954ba4a46a914df0",
+      "url": "https://github.com/Shadowstar2/Vanadium-Anticheat/commit/cfd23579c80798173f6a6920954ba4a46a914df0"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat(profile): add ClientProfile bitflags, Eaglercraft tracker, and hot-reloadable config",
+      "project": "vanadium-anticheat",
+      "repo": "Vanadium-Anticheat",
+      "sha": "829f99c0e75d23460dc54386d15a997a1a6515ba",
+      "url": "https://github.com/Shadowstar2/Vanadium-Anticheat/commit/829f99c0e75d23460dc54386d15a997a1a6515ba"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "chore: scaffold Paper 1.21+ Kotlin 2.1 Gradle project and plugin metadata",
+      "project": "vanadium-anticheat",
+      "repo": "Vanadium-Anticheat",
+      "sha": "9a0822c80e69ce3575427c37d33470576b75461c",
+      "url": "https://github.com/Shadowstar2/Vanadium-Anticheat/commit/9a0822c80e69ce3575427c37d33470576b75461c"
+    },
     {
       "date": "2026-12-26",
       "text": "docs: document ring-size-mb, resident cap, and backpressure telemetry",
@@ -42,20 +122,84 @@
       "url": "https://github.com/Shadowstar2/Chromoly/commit/524e1cfa7229ecd0787457ea59dd2b038bdcfc5f"
     },
     {
-      "date": "2026-12-26",
-      "text": "feat: update Chromoly details and handle empty repos in changelog sync",
-      "project": "portfolio",
-      "repo": "portfolio",
-      "sha": "fd32a910cb8e376e946bcb95a54003076b93a2bd",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/fd32a910cb8e376e946bcb95a54003076b93a2bd"
-    },
-    {
       "date": "2026-12-25",
       "text": "chore: sync latest changelog snapshot",
       "project": "portfolio",
       "repo": "portfolio",
       "sha": "463d2c87bd834eaa8bff74dbac1d25177dd11f7a",
       "url": "https://github.com/Shadowstar2/portfolio/commit/463d2c87bd834eaa8bff74dbac1d25177dd11f7a"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: add Chromoly project page, diagram, and changelog integration",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "0fbc0d792da3a1c20bd43692192a792b5d62d9d7",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/0fbc0d792da3a1c20bd43692192a792b5d62d9d7"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "style: match GitHub and pagination box brightness to live website button",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "1f2ae1125eb3d9b80a7f3a6fd0dd9177ad6c49c8",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/1f2ae1125eb3d9b80a7f3a6fd0dd9177ad6c49c8"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: paginate individual project changelogs at 12 entries per page",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "8eb134bc5adcab9d4f40b2111f6d92b260576e92",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/8eb134bc5adcab9d4f40b2111f6d92b260576e92"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: include Cloudflare-Proxy commits under shadow-proxy in changelogs",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "a65729acec6c0887c73b2346d535ff5a57e160de",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/a65729acec6c0887c73b2346d535ff5a57e160de"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: add Discord/Minecraft handle and database tools to About and Tools",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "bee732b7126b05ac2017259523dc993236ebd974",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/bee732b7126b05ac2017259523dc993236ebd974"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: link project repos and websites and exclude Cloudflare-Proxy from changelogs",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "a7e4068bac24ea063ee5f4154c8438b6a52ca9c6",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/a7e4068bac24ea063ee5f4154c8438b6a52ca9c6"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: paginate changelog at 50 entries and remove static fallbacks",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "5a3e77a65c314950d8e2a2020b8096d9daacc510",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/5a3e77a65c314950d8e2a2020b8096d9daacc510"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "chore: sync weekly changelog snapshot",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "7e65f1688e3cb552dcb6f869aeddf9aa563ba178",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/7e65f1688e3cb552dcb6f869aeddf9aa563ba178"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "feat: add automated GitHub changelog with weekly snapshot and /changelog page",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "f9efc3cc06c8dfd0d931eb88dd5a5ff8fd82584d",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/f9efc3cc06c8dfd0d931eb88dd5a5ff8fd82584d"
     },
     {
       "date": "2026-12-25",
@@ -371,70 +515,6 @@
     },
     {
       "date": "2026-12-25",
-      "text": "feat: add Chromoly project page, diagram, and changelog integration",
-      "project": "portfolio",
-      "repo": "portfolio",
-      "sha": "0fbc0d792da3a1c20bd43692192a792b5d62d9d7",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/0fbc0d792da3a1c20bd43692192a792b5d62d9d7"
-    },
-    {
-      "date": "2026-12-25",
-      "text": "style: match GitHub and pagination box brightness to live website button",
-      "project": "portfolio",
-      "repo": "portfolio",
-      "sha": "1f2ae1125eb3d9b80a7f3a6fd0dd9177ad6c49c8",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/1f2ae1125eb3d9b80a7f3a6fd0dd9177ad6c49c8"
-    },
-    {
-      "date": "2026-12-25",
-      "text": "feat: paginate individual project changelogs at 12 entries per page",
-      "project": "portfolio",
-      "repo": "portfolio",
-      "sha": "8eb134bc5adcab9d4f40b2111f6d92b260576e92",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/8eb134bc5adcab9d4f40b2111f6d92b260576e92"
-    },
-    {
-      "date": "2026-12-25",
-      "text": "feat: include Cloudflare-Proxy commits under shadow-proxy in changelogs",
-      "project": "portfolio",
-      "repo": "portfolio",
-      "sha": "a65729acec6c0887c73b2346d535ff5a57e160de",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/a65729acec6c0887c73b2346d535ff5a57e160de"
-    },
-    {
-      "date": "2026-12-25",
-      "text": "feat: add Discord/Minecraft handle and database tools to About and Tools",
-      "project": "portfolio",
-      "repo": "portfolio",
-      "sha": "bee732b7126b05ac2017259523dc993236ebd974",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/bee732b7126b05ac2017259523dc993236ebd974"
-    },
-    {
-      "date": "2026-12-25",
-      "text": "feat: link project repos and websites and exclude Cloudflare-Proxy from changelogs",
-      "project": "portfolio",
-      "repo": "portfolio",
-      "sha": "a7e4068bac24ea063ee5f4154c8438b6a52ca9c6",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/a7e4068bac24ea063ee5f4154c8438b6a52ca9c6"
-    },
-    {
-      "date": "2026-12-25",
-      "text": "feat: paginate changelog at 50 entries and remove static fallbacks",
-      "project": "portfolio",
-      "repo": "portfolio",
-      "sha": "5a3e77a65c314950d8e2a2020b8096d9daacc510",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/5a3e77a65c314950d8e2a2020b8096d9daacc510"
-    },
-    {
-      "date": "2026-12-25",
-      "text": "chore: sync weekly changelog snapshot",
-      "project": "portfolio",
-      "repo": "portfolio",
-      "sha": "7e65f1688e3cb552dcb6f869aeddf9aa563ba178",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/7e65f1688e3cb552dcb6f869aeddf9aa563ba178"
-    },
-    {
-      "date": "2026-12-25",
       "text": "style: replace native selects with theme-matched CustomSelect menus",
       "project": "simplechat-lite",
       "repo": "SimpleChat-Lite",
@@ -554,14 +634,6 @@
       "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/ee2317e1e145c267bf9feef990cb4463599fc27c"
     },
     {
-      "date": "2026-12-25",
-      "text": "feat: add automated GitHub changelog with weekly snapshot and /changelog page",
-      "project": "portfolio",
-      "repo": "portfolio",
-      "sha": "f9efc3cc06c8dfd0d931eb88dd5a5ff8fd82584d",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/f9efc3cc06c8dfd0d931eb88dd5a5ff8fd82584d"
-    },
-    {
       "date": "2026-12-24",
       "text": "Sync Quantum Mind research changelog dates",
       "project": "portfolio",
@@ -656,6 +728,78 @@
       "repo": "portfolio",
       "sha": "06837d55b8dfef1396fde18851bbabc57413ffd5",
       "url": "https://github.com/Shadowstar2/portfolio/commit/06837d55b8dfef1396fde18851bbabc57413ffd5"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Use Wrangler Supabase vars for Vite builds",
+      "project": "simplechat",
+      "repo": "SimpleChat",
+      "sha": "364a89fe8e256bdd9924e1d3da70bfb689473246",
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/364a89fe8e256bdd9924e1d3da70bfb689473246"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Configure Supabase Worker runtime vars",
+      "project": "simplechat",
+      "repo": "SimpleChat",
+      "sha": "b60db8ed9dda7a9d1ca8f9874b2b210ebc0d40ec",
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/b60db8ed9dda7a9d1ca8f9874b2b210ebc0d40ec"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Use username availability RPC",
+      "project": "simplechat",
+      "repo": "SimpleChat",
+      "sha": "1c0e911d7dc055970b7a15851be0b217a18d8b68",
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/1c0e911d7dc055970b7a15851be0b217a18d8b68"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Fix Supabase signup lookup and auth routes",
+      "project": "simplechat",
+      "repo": "SimpleChat",
+      "sha": "23e8ea18d1df24a76762423dac27bdfe584a069d",
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/23e8ea18d1df24a76762423dac27bdfe584a069d"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Improve username auth errors and synthetic email",
+      "project": "simplechat",
+      "repo": "SimpleChat",
+      "sha": "3902e5a67fe9f2fa46e11779030fe4350801693c",
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/3902e5a67fe9f2fa46e11779030fe4350801693c"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Add username-first auth and chat layout updates",
+      "project": "simplechat",
+      "repo": "SimpleChat",
+      "sha": "e561812d2fd7d95a6a4ee570b4e2a99c19750b1d",
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/e561812d2fd7d95a6a4ee570b4e2a99c19750b1d"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Remove legacy channel wording from frontend",
+      "project": "simplechat",
+      "repo": "SimpleChat",
+      "sha": "d0b80337c145860dd23c96d6f3563aca72e696f7",
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/d0b80337c145860dd23c96d6f3563aca72e696f7"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Show detailed Supabase conversation errors",
+      "project": "simplechat",
+      "repo": "SimpleChat",
+      "sha": "4c4c78347ae523183221804155f4f55ffe177754",
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/4c4c78347ae523183221804155f4f55ffe177754"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Align chat queries with conversation schema",
+      "project": "simplechat",
+      "repo": "SimpleChat",
+      "sha": "b59d8aed503568605b2efe3cc2ed52788da91dd5",
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/b59d8aed503568605b2efe3cc2ed52788da91dd5"
     },
     {
       "date": "2026-12-23",
@@ -834,78 +978,6 @@
       "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/a183078e87b9659093335675ca33acf74982d067"
     },
     {
-      "date": "2026-12-23",
-      "text": "Use Wrangler Supabase vars for Vite builds",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
-      "sha": "364a89fe8e256bdd9924e1d3da70bfb689473246",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/364a89fe8e256bdd9924e1d3da70bfb689473246"
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Configure Supabase Worker runtime vars",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
-      "sha": "b60db8ed9dda7a9d1ca8f9874b2b210ebc0d40ec",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/b60db8ed9dda7a9d1ca8f9874b2b210ebc0d40ec"
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Use username availability RPC",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
-      "sha": "1c0e911d7dc055970b7a15851be0b217a18d8b68",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/1c0e911d7dc055970b7a15851be0b217a18d8b68"
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Fix Supabase signup lookup and auth routes",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
-      "sha": "23e8ea18d1df24a76762423dac27bdfe584a069d",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/23e8ea18d1df24a76762423dac27bdfe584a069d"
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Improve username auth errors and synthetic email",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
-      "sha": "3902e5a67fe9f2fa46e11779030fe4350801693c",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/3902e5a67fe9f2fa46e11779030fe4350801693c"
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Add username-first auth and chat layout updates",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
-      "sha": "e561812d2fd7d95a6a4ee570b4e2a99c19750b1d",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/e561812d2fd7d95a6a4ee570b4e2a99c19750b1d"
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Remove legacy channel wording from frontend",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
-      "sha": "d0b80337c145860dd23c96d6f3563aca72e696f7",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/d0b80337c145860dd23c96d6f3563aca72e696f7"
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Show detailed Supabase conversation errors",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
-      "sha": "4c4c78347ae523183221804155f4f55ffe177754",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/4c4c78347ae523183221804155f4f55ffe177754"
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Align chat queries with conversation schema",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
-      "sha": "b59d8aed503568605b2efe3cc2ed52788da91dd5",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/b59d8aed503568605b2efe3cc2ed52788da91dd5"
-    },
-    {
       "date": "2026-12-22",
       "text": "Update Cipher dossier and center project previews",
       "project": "portfolio",
@@ -916,66 +988,66 @@
     {
       "date": "2026-12-22",
       "text": "Clean up Google OAuth return URLs",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
+      "project": "simplechat",
+      "repo": "SimpleChat",
       "sha": "27a33de33a645a5bb6a1612257c3de1e0a7c17a2",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/27a33de33a645a5bb6a1612257c3de1e0a7c17a2"
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/27a33de33a645a5bb6a1612257c3de1e0a7c17a2"
     },
     {
       "date": "2026-12-22",
       "text": "Update workspace and email examples",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
+      "project": "simplechat",
+      "repo": "SimpleChat",
       "sha": "79c15e565a57b91fde7d981421c6f94303d21e2d",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/79c15e565a57b91fde7d981421c6f94303d21e2d"
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/79c15e565a57b91fde7d981421c6f94303d21e2d"
     },
     {
       "date": "2026-12-22",
       "text": "Add SimpleChat logo and favicon",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
+      "project": "simplechat",
+      "repo": "SimpleChat",
       "sha": "ff1a4e526da6002257c71cbbf389ab367dd05b2d",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/ff1a4e526da6002257c71cbbf389ab367dd05b2d"
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/ff1a4e526da6002257c71cbbf389ab367dd05b2d"
     },
     {
       "date": "2026-12-22",
       "text": "Refactor app into modular components",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
+      "project": "simplechat",
+      "repo": "SimpleChat",
       "sha": "223d8cea48c68616b2d3e74188f16b657ceb63c6",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/223d8cea48c68616b2d3e74188f16b657ceb63c6"
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/223d8cea48c68616b2d3e74188f16b657ceb63c6"
     },
     {
       "date": "2026-12-22",
       "text": "Add MIT license",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
+      "project": "simplechat",
+      "repo": "SimpleChat",
       "sha": "cc98f5697c89c9be3510f69557aa7619bef2e6ca",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/cc98f5697c89c9be3510f69557aa7619bef2e6ca"
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/cc98f5697c89c9be3510f69557aa7619bef2e6ca"
     },
     {
       "date": "2026-12-22",
       "text": "Fix nullable Supabase realtime client",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
+      "project": "simplechat",
+      "repo": "SimpleChat",
       "sha": "cfd1dfba1a7a2e13dfc7a1f31df4d1da46a3b87c",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/cfd1dfba1a7a2e13dfc7a1f31df4d1da46a3b87c"
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/cfd1dfba1a7a2e13dfc7a1f31df4d1da46a3b87c"
     },
     {
       "date": "2026-12-22",
       "text": "Build SimpleChat v1.0.0",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
+      "project": "simplechat",
+      "repo": "SimpleChat",
       "sha": "4d7866a66064e12ce28110a611119950d35ca9b3",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/4d7866a66064e12ce28110a611119950d35ca9b3"
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/4d7866a66064e12ce28110a611119950d35ca9b3"
     },
     {
       "date": "2026-12-22",
       "text": "first commit",
-      "project": "simplechat-lite",
-      "repo": "SimpleChat-Lite",
+      "project": "simplechat",
+      "repo": "SimpleChat",
       "sha": "c06d8c234587383529a325135906787ccf05326f",
-      "url": "https://github.com/Shadowstar2/SimpleChat-Lite/commit/c06d8c234587383529a325135906787ccf05326f"
+      "url": "https://github.com/Shadowstar2/SimpleChat/commit/c06d8c234587383529a325135906787ccf05326f"
     },
     {
       "date": "2026-12-21",
