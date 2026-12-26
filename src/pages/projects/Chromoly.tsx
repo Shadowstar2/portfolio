@@ -19,8 +19,8 @@ export const metadata: ProjectMeta = {
 };
 
 const architecturePoints = [
-  ['Single-JAR distribution', 'Gradle compiles rust-core and embeds the platform cdylib under natives/<os>-<arch>/. At runtime, ChromolyPlugin extracts, SHA-256 verifies, and loads it via FFM SymbolLookup.libraryLookup.'],
-  ['Memory & FFM', 'One process-wide Arena.ofShared() allocation backs both SPSC ring buffers and a pre-allocated off-heap payload slab via MemorySegment, ValueLayout, VarHandle, and Linker.'],
+  ['Single-JAR distribution', 'Gradle compiles rust-core and embeds platform cdylibs under natives/<os>-<arch>/. At runtime, ChromolyPlugin extracts, SHA-256 verifies, and loads the matching binary via FFM SymbolLookup.libraryLookup.'],
+  ['Memory & FFM', 'One process-wide Arena.ofShared() allocation backs both SPSC ring buffers and a pre-allocated off-heap payload slab, using bulk MemorySegment.copy alongside ValueLayout, VarHandle, and Linker.'],
   ['SPSC topology', 'One channel pair (cmdRing: JVM → Rust, cplRing: Rust → JVM) where Paper’s main tick thread is the sole producer/consumer, drained once per tick.'],
   ['Cache-line isolation', 'Ring head (offset 64) and tail (offset 128) indices are separated by 64-byte cache-line padding to eliminate false sharing.'],
   ['Binary header', '32-byte #[repr(C)] little-endian header with magic 0x434D4C59 ("CMLY"), version, msg_type, flags, payload_len, correlation_id, and epoch_gen.'],
@@ -28,11 +28,11 @@ const architecturePoints = [
 ];
 
 const nativeTargets = [
-  ['Windows x86_64', 'natives/windows-x86_64/chromoly_core.dll'],
-  ['Linux x86_64', 'natives/linux-x86_64/libchromoly_core.so'],
-  ['Linux aarch64', 'natives/linux-aarch64/libchromoly_core.so'],
-  ['macOS aarch64', 'natives/macos-aarch64/libchromoly_core.dylib'],
-  ['macOS x86_64', 'natives/macos-x86_64/libchromoly_core.dylib']
+  ['Windows x86_64', 'natives/windows-x86_64/chromoly_core.dll', 'Yes'],
+  ['Linux x86_64', 'natives/linux-x86_64/libchromoly_core.so', 'Yes (ubuntu-22.04)'],
+  ['Linux aarch64', 'natives/linux-aarch64/libchromoly_core.so', 'Host build / -PnativesDir'],
+  ['macOS aarch64', 'natives/macos-aarch64/libchromoly_core.dylib', 'Host build / -PnativesDir'],
+  ['macOS x86_64', 'natives/macos-x86_64/libchromoly_core.dylib', 'Host build / -PnativesDir']
 ];
 
 export default function Chromoly() {
@@ -58,31 +58,39 @@ export default function Chromoly() {
         </section>
 
         <section className="mb-9">
-          <h2 className="mb-3 text-lg font-semibold">v1.0.0 MVP · RaycastService</h2>
-          <p className="text-sm leading-7 text-slate-400">
-            <code className="font-mono text-[11px] text-slate-300">RaycastService</code> writes flat 48-byte{' '}
-            <code className="font-mono text-[11px] text-slate-300">RayInput</code> structs into disjoint off-heap slab
-            partitions, executes parallel raycasting in Rust via Rayon against the deterministic baseline floor plane (
-            <code className="font-mono text-[11px] text-slate-300">y &lt; 0</code>), and writes flat 48-byte{' '}
-            <code className="font-mono text-[11px] text-slate-300">RayHit</code> structs back into the slab.
+          <h2 className="mb-3 text-lg font-semibold">RaycastService &amp; benchmarks</h2>
+          <p className="mb-3 text-sm leading-7 text-slate-400">
+            <code className="font-mono text-[11px] text-slate-300">RaycastService</code> transfers flat 48-byte{' '}
+            <code className="font-mono text-[11px] text-slate-300">RayInput</code> structs and 56-byte{' '}
+            <code className="font-mono text-[11px] text-slate-300">EntityAabb</code> batches into disjoint off-heap slab
+            partitions via bulk <code className="font-mono text-[11px] text-slate-300">MemorySegment.copy</code>,
+            executes parallel raycasting in Rust via Rayon, and writes flat 48-byte{' '}
+            <code className="font-mono text-[11px] text-slate-300">RayHit</code> results back into the slab.
+          </p>
+          <p className="text-xs leading-6 text-slate-400">
+            Includes <code className="font-mono text-[11px] text-amber-200">/chromoly bench rays</code> and{' '}
+            <code className="font-mono text-[11px] text-amber-200">/chromoly bench entities</code> subcommands for
+            measuring off-thread throughput and parity.
           </p>
         </section>
 
         <section className="mb-9">
           <h2 className="mb-3 text-lg font-semibold">Embedded native layout</h2>
           <div className="overflow-x-auto border border-line">
-            <table className="w-full min-w-[470px] border-collapse text-left text-xs">
+            <table className="w-full min-w-[540px] border-collapse text-left text-xs">
               <thead className="bg-panel font-mono text-[9px] uppercase tracking-wide text-slate-500">
                 <tr>
                   <th className="p-3">Platform</th>
                   <th className="p-3">Embedded JAR Resource Path</th>
+                  <th className="p-3">Release JAR</th>
                 </tr>
               </thead>
               <tbody>
-                {nativeTargets.map(([platform, resourcePath]) => (
+                {nativeTargets.map(([platform, resourcePath, releaseStatus]) => (
                   <tr className="border-t border-line" key={platform}>
                     <td className="p-3 text-slate-300">{platform}</td>
                     <td className="p-3 font-mono text-[10px] text-amber-200">{resourcePath}</td>
+                    <td className="p-3 font-mono text-[10px] text-slate-400">{releaseStatus}</td>
                   </tr>
                 ))}
               </tbody>

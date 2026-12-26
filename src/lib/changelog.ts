@@ -113,7 +113,14 @@ async function fetchRepoCommits(repoName: string, since: string | null): Promise
 
   for (let page = 1; page <= MAX_COMMIT_PAGES; page++) {
     const url = `${GITHUB_API}/repos/${GITHUB_USER}/${encodeURIComponent(repoName)}/commits?per_page=100&page=${page}${sinceParam}`;
-    const commits = await fetchJson<GitHubCommit[]>(url);
+    const res = await fetch(url, {
+      headers: { Accept: 'application/vnd.github+json' }
+    });
+    if (res.status === 409) break; // Empty repository has no commits yet
+    if (!res.ok) {
+      throw new Error(`GitHub API ${res.status}`);
+    }
+    const commits = (await res.json()) as GitHubCommit[];
     if (commits.length === 0) break;
     for (const commit of commits) {
       results.push(mapCommitToEntry(repoName, commit));

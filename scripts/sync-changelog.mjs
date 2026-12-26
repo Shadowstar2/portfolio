@@ -54,7 +54,12 @@ async function fetchRepoCommits(repoName, since) {
 
   for (let page = 1; page <= 50; page++) {
     const url = `${GITHUB_API}/repos/${GITHUB_USER}/${encodeURIComponent(repoName)}/commits?per_page=100&page=${page}${sinceParam}`;
-    const commits = await fetchJson(url);
+    const res = await fetch(url, { headers });
+    if (res.status === 409) break; // Empty repository has no commits yet
+    if (!res.ok) {
+      throw new Error(`GitHub API ${res.status} for ${url}`);
+    }
+    const commits = await res.json();
     if (commits.length === 0) break;
 
     for (const item of commits) {
