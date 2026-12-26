@@ -5,7 +5,7 @@ import type { ChangeLogEntry, ChangelogSnapshot } from '../types';
 const GITHUB_USER = 'Shadowstar2';
 const GITHUB_API = 'https://api.github.com';
 const CACHE_KEY = 'shadow_portfolio_changelog_v1';
-const CACHE_TTL_MS = 15 * 60 * 1000;
+const CACHE_TTL_MS = 2 * 60 * 1000;
 const MAX_COMMIT_PAGES = 10;
 
 const REPO_TO_PROJECT_SLUG: Record<string, string> = {

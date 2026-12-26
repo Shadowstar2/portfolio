@@ -1,6 +1,54 @@
 {
-  "lastSyncedAt": "2026-12-26T01:12:51.245Z",
+  "lastSyncedAt": "2026-12-26T01:17:33.291Z",
   "entries": [
+    {
+      "date": "2026-12-26",
+      "text": "docs: document ring-size-mb, resident cap, and backpressure telemetry",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "ae8b36bdec114b21d079f299e90e9ff6f186fd4a",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/ae8b36bdec114b21d079f299e90e9ff6f186fd4a"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "test: cover ring sizing, resident cap enforcement, and backpressure",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "eba44f63e2a019811c1466e9a684709f449d47ac",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/eba44f63e2a019811c1466e9a684709f449d47ac"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat(runtime): add async backpressure warnings and resident status telemetry",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "50426754afd7c76d5e8e209808c484b06e13a9b0",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/50426754afd7c76d5e8e209808c484b06e13a9b0"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat(config): add ring-size-mb and max-resident-memory-mb settings",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "a3044a1b96848e0f3f460696cf9cf4dc9b6b9598",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/a3044a1b96848e0f3f460696cf9cf4dc9b6b9598"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat(rust-core): add capped auto-scaled resident state pool and stats ABI",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "524e1cfa7229ecd0787457ea59dd2b038bdcfc5f",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/524e1cfa7229ecd0787457ea59dd2b038bdcfc5f"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat: update Chromoly details and handle empty repos in changelog sync",
+      "project": "portfolio",
+      "repo": "portfolio",
+      "sha": "fd32a910cb8e376e946bcb95a54003076b93a2bd",
+      "url": "https://github.com/Shadowstar2/portfolio/commit/fd32a910cb8e376e946bcb95a54003076b93a2bd"
+    },
     {
       "date": "2026-12-25",
       "text": "chore: sync latest changelog snapshot",
